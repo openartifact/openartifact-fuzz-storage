@@ -1,0 +1,4 @@
+--- FAIL: FuzzPodfileLock (0.00s)
+    fuzz_test.go:172: open testdata/Podfile.lock: no such file or directory
+FAIL
+coverage: 0.9% of statements in github.com/openartifact/openartifact/...

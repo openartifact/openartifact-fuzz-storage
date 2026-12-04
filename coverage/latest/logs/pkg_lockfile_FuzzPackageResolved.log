@@ -1,0 +1,4 @@
+--- FAIL: FuzzPackageResolved (0.00s)
+    fuzz_test.go:151: open testdata/Package.resolved: no such file or directory
+FAIL
+coverage: 0.9% of statements in github.com/openartifact/openartifact/...

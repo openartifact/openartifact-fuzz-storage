@@ -1,0 +1,4 @@
+--- FAIL: FuzzRenvLock (0.00s)
+    fuzz_test.go:165: open testdata/renv.lock: no such file or directory
+FAIL
+coverage: 0.9% of statements in github.com/openartifact/openartifact/...
