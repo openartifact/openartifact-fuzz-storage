@@ -12311,7 +12311,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:39.2,39.36 1 0
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:40.3,41.1 1 0
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:43.2,43.11 1 0
-/github/workspace/build-out/src/openartifact/internal/format/base/spool.go:48.2,50.1 2 682
+/github/workspace/build-out/src/openartifact/internal/format/base/spool.go:48.2,50.1 2 592
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:69.2,69.18 1 2058
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:70.3,71.1 1 0
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:73.2,74.27 2 2058
@@ -12947,14 +12947,14 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:982.3,982.28 1 31824
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:983.4,984.1 1 11
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:987.2,987.13 1 3748
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:994.2,994.23 1 17014
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:996.3,996.60 1 13912
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:998.3,998.51 1 1462
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:994.2,994.23 1 17042
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:996.3,996.60 1 13935
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:998.3,998.51 1 1466
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:998.53,998.78 1 1158
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:1000.3,1000.62 1 322
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:1000.3,1000.62 1 323
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:1000.64,1000.89 1 168
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:1002.3,1002.23 1 1244
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:1003.4,1003.44 1 7431
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:1003.4,1003.44 1 7445
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:1004.5,1005.1 1 13
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:1009.2,1009.13 1 1305
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:1017.2,1018.1 2 1221
@@ -13294,7 +13294,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/importmeta/importmeta.go:97.4,98.11 2 0
 /github/workspace/build-out/src/openartifact/internal/importmeta/importmeta.go:99.5,106.1 2 0
 /github/workspace/build-out/src/openartifact/internal/importmeta/importmeta.go:108.4,108.67 1 0
-/github/workspace/build-out/src/openartifact/internal/iocopy/iocopy.go:19.2,21.1 2 365
+/github/workspace/build-out/src/openartifact/internal/iocopy/iocopy.go:19.2,21.1 2 354
 /github/workspace/build-out/src/openartifact/internal/iocopy/iocopy.go:37.2,37.39 1 407
 /github/workspace/build-out/src/openartifact/internal/iocopy/iocopy.go:38.3,38.34 1 0
 /github/workspace/build-out/src/openartifact/internal/iocopy/iocopy.go:39.4,40.1 1 0

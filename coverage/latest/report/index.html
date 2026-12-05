@@ -138642,7 +138642,7 @@ func currentSpoolDir() string {
 
 //nolint:gochecknoglobals // sync.Pool of read-ahead buffers, same reason
 var headPool = sync.Pool{New: func() any {
-        <span class="cov7" title="1137">b := make([]byte, spoolMemoryLimit+1)
+        <span class="cov7" title="1049">b := make([]byte, spoolMemoryLimit+1)
         return &amp;b
 </span>}}
 
@@ -141023,22 +141023,22 @@ func validRevision(s string) bool {
 // refused: it delimits the package id and revision in a file's repository path,
 // so a recipe file named "id#rev/x" would collide with a package file.
 func validFilename(name string) bool {
-        <span class="cov7" title="11715">return len(name) &lt;= maxFilenameLen &amp;&amp; plainText(name) &amp;&amp; pathseg.Path(name) &amp;&amp; !strings.Contains(name, "#")
+        <span class="cov7" title="11717">return len(name) &lt;= maxFilenameLen &amp;&amp; plainText(name) &amp;&amp; pathseg.Path(name) &amp;&amp; !strings.Contains(name, "#")
 </span>}
 
 // plainText reports whether s is valid UTF-8 without control characters.
 func plainText(s string) bool {
-        <span class="cov8" title="52657">if !utf8.ValidString(s) </span>{
+        <span class="cov8" title="52659">if !utf8.ValidString(s) </span>{
                 <span class="cov4" title="271">return false
 </span>        }
 
-        <span class="cov8" title="52386">for _, c := range s </span>{
-                <span class="cov10" title="440738">if c &lt; 0x20 || c == 0x7f </span>{
+        <span class="cov8" title="52388">for _, c := range s </span>{
+                <span class="cov10" title="440761">if c &lt; 0x20 || c == 0x7f </span>{
                         <span class="cov4" title="87">return false
 </span>                }
         }
 
-        <span class="cov8" title="52299">return true</span>
+        <span class="cov8" title="52301">return true</span>
 }
 
 // writeJSON writes v as an application/json response; the conan client rejects
@@ -141812,12 +141812,12 @@ func (h *HTTPHandler) handleV1UploadURLs(w http.ResponseWriter, r *http.Request)
 </span>        }
 
         <span class="cov5" title="89">for name, size := range sizes </span>{
-                <span class="cov5" title="95">if !validFilename(name) || size &lt; 0 </span>{
+                <span class="cov5" title="97">if !validFilename(name) || size &lt; 0 </span>{
                         <span class="cov3" title="11">http.Error(w, "invalid file list", http.StatusBadRequest)
                         return
 </span>                }
 
-                <span class="cov5" title="84">if size &gt; maxConanUploadBytes </span>{
+                <span class="cov5" title="86">if size &gt; maxConanUploadBytes </span>{
                         <span class="cov0" title="0">http.Error(w, "upload too large", http.StatusRequestEntityTooLarge)
                         return
 </span>                }
@@ -150131,7 +150131,7 @@ func writeMaintainers(buf *bytes.Buffer, maintainers []map[string]string) bool {
 </span>                }
 
                 <span class="cov4" title="38">for key, value := range m </span>{
-                        <span class="cov4" title="78">if len(key) &gt; maxKey || !letters(key) || keyword(key) ||
+                        <span class="cov4" title="72">if len(key) &gt; maxKey || !letters(key) || keyword(key) ||
                                 !plainScalar(value, len(entryItemMapField)+len(key)+2) </span>{
                                 <span class="cov3" title="17">return false
 </span>                        }
@@ -150204,58 +150204,58 @@ func plainKey(s string) bool {
 // contain a space, must end at or before column yamlBestWidth so that no line
 // fold applies.
 func plainScalar(s string, col int) bool {
-        <span class="cov6" title="789">if !plainStart(s) </span>{
-                <span class="cov3" title="18">return false
+        <span class="cov6" title="783">if !plainStart(s) </span>{
+                <span class="cov3" title="19">return false
 </span>        }
 
-        <span class="cov6" title="771">for i := range len(s) </span>{
-                <span class="cov9" title="16973">switch c := s[i]; </span>{
-                case alnum(c), c == '.', c == '_', c == '-', c == '+', c == '/', c == '@', c == '%', c == '=':<span class="cov9" title="16476"></span>
+        <span class="cov6" title="764">for i := range len(s) </span>{
+                <span class="cov9" title="16864">switch c := s[i]; </span>{
+                case alnum(c), c == '.', c == '_', c == '-', c == '+', c == '/', c == '@', c == '%', c == '=':<span class="cov9" title="16370"></span>
                 case c == ' ':
                         <span class="cov6" title="318">if s[i-1] == ' ' || i == len(s)-1 || col+len(s) &gt; yamlBestWidth </span>{
                                 <span class="cov2" title="5">return false
 </span>                        }
                 case c == ':':
-                        <span class="cov5" title="136">if i == len(s)-1 || s[i+1] == ' ' </span>{
+                        <span class="cov5" title="134">if i == len(s)-1 || s[i+1] == ' ' </span>{
                                 <span class="cov2" title="7">return false
 </span>                        }
                 default:
-                        <span class="cov4" title="43">return false</span>
+                        <span class="cov4" title="42">return false</span>
                 }
         }
 
-        <span class="cov6" title="716">return true</span>
+        <span class="cov6" title="710">return true</span>
 }
 
 // plainStart reports whether s starts with a letter or digit and would resolve
 // to a string, not to a bool, null, number or timestamp.
 func plainStart(s string) bool {
-        <span class="cov7" title="999">switch </span>{
+        <span class="cov7" title="993">switch </span>{
         case s == "":
                 <span class="cov0" title="0">return false</span>
         case isLetter(s[0]):
-                <span class="cov6" title="682">return !keyword(s)</span>
+                <span class="cov6" title="676">return !keyword(s)</span>
         case isDigit(s[0]):
-                <span class="cov5" title="257">return digitStringIsText(s)</span>
+                <span class="cov5" title="256">return digitStringIsText(s)</span>
         default:
-                <span class="cov4" title="60">return false</span>
+                <span class="cov4" title="61">return false</span>
         }
 }
 
 // keyword reports whether s is, in any case, a word the yaml 1.1 resolver reads
 // as a bool or null.
 func keyword(s string) bool {
-        <span class="cov6" title="752">if len(s) &gt; len("false") </span>{
-                <span class="cov6" title="440">return false
+        <span class="cov6" title="740">if len(s) &gt; len("false") </span>{
+                <span class="cov6" title="432">return false
 </span>        }
 
-        <span class="cov6" title="312">for _, k := range [...]string{"y", "n", "yes", "no", "on", "off", "true", "false", "null", "nan", "inf"} </span>{
-                <span class="cov8" title="3420">if strings.EqualFold(s, k) </span>{
+        <span class="cov6" title="308">for _, k := range [...]string{"y", "n", "yes", "no", "on", "off", "true", "false", "null", "nan", "inf"} </span>{
+                <span class="cov8" title="3376">if strings.EqualFold(s, k) </span>{
                         <span class="cov1" title="2">return true
 </span>                }
         }
 
-        <span class="cov6" title="310">return false</span>
+        <span class="cov6" title="306">return false</span>
 }
 
 // digitStringIsText reports whether s, which starts with a digit, certainly
@@ -150267,19 +150267,19 @@ func keyword(s string) bool {
 // That leaves versions with two dots ("1.0.0"), strings with any other letter
 // and hex digests that contain a letter other than e.
 func digitStringIsText(s string) bool {
-        <span class="cov5" title="257">dots := 0
+        <span class="cov5" title="256">dots := 0
         nonExponentLetter := false
         separator := false
 </span>
-        <span class="cov5" title="257">for i := range len(s) </span>{
-                <span class="cov8" title="4907">switch c := s[i]; </span>{
+        <span class="cov5" title="256">for i := range len(s) </span>{
+                <span class="cov8" title="4902">switch c := s[i]; </span>{
                 case c == '.':
-                        <span class="cov6" title="342">dots++</span>
+                        <span class="cov6" title="340">dots++</span>
                 case isLetter(c):
-                        <span class="cov7" title="1383">switch c </span>{
+                        <span class="cov7" title="1381">switch c </span>{
                         case 'e', 'E':<span class="cov5" title="207"></span>
                         case 'a', 'b', 'c', 'd', 'f', 'A', 'B', 'C', 'D', 'F', 'x', 'X', 'o', 'O', 't', 'T', 'z', 'Z':
-                                <span class="cov7" title="1121">nonExponentLetter = true</span>
+                                <span class="cov7" title="1119">nonExponentLetter = true</span>
                         default:
                                 <span class="cov4" title="55">return true</span>
                         }
@@ -150288,8 +150288,8 @@ func digitStringIsText(s string) bool {
                 }
         }
 
-        <span class="cov5" title="202">if dots &gt;= 2 </span>{
-                <span class="cov5" title="151">return true
+        <span class="cov5" title="201">if dots &gt;= 2 </span>{
+                <span class="cov5" title="150">return true
 </span>        }
 
         <span class="cov4" title="51">return nonExponentLetter &amp;&amp; !separator &amp;&amp; !prefixedInteger(s)</span>
@@ -150325,22 +150325,22 @@ func prefixedInteger(s string) bool {
 }
 
 func letters(s string) bool {
-        <span class="cov4" title="77">if s == "" </span>{
+        <span class="cov4" title="71">if s == "" </span>{
                 <span class="cov0" title="0">return false
 </span>        }
 
-        <span class="cov4" title="77">for i := range len(s) </span>{
-                <span class="cov6" title="328">if !isLetter(s[i]) </span>{
+        <span class="cov4" title="71">for i := range len(s) </span>{
+                <span class="cov6" title="296">if !isLetter(s[i]) </span>{
                         <span class="cov2" title="7">return false
 </span>                }
         }
 
-        <span class="cov4" title="70">return true</span>
+        <span class="cov4" title="64">return true</span>
 }
 
-func alnum(c byte) bool    { <span class="cov9" title="18764">return isLetter(c) || isDigit(c) }</span>
-func isDigit(c byte) bool  { <span class="cov8" title="7605">return c &gt;= '0' &amp;&amp; c &lt;= '9' }</span>
-func isLetter(c byte) bool { <span class="cov10" title="24656">return c &gt;= 'a' &amp;&amp; c &lt;= 'z' || c &gt;= 'A' &amp;&amp; c &lt;= 'Z' }</span>
+func alnum(c byte) bool    { <span class="cov9" title="18655">return isLetter(c) || isDigit(c) }</span>
+func isDigit(c byte) bool  { <span class="cov8" title="7585">return c &gt;= '0' &amp;&amp; c &lt;= '9' }</span>
+func isLetter(c byte) bool { <span class="cov10" title="24506">return c &gt;= 'a' &amp;&amp; c &lt;= 'z' || c &gt;= 'A' &amp;&amp; c &lt;= 'Z' }</span>
 </pre>
 		
 		<pre class="file" id="file496" style="display: none">// SPDX-FileCopyrightText: The OpenArtifact Authors
@@ -158016,7 +158016,7 @@ func selectSpecs(gems []*models.RubyGem, kind specsKind) []*models.RubyGem {
                 }
 
                 <span class="cov6" title="780">out := slices.SortedFunc(maps.Values(latest), func(a, b *models.RubyGem) int </span>{
-                        <span class="cov4" title="104">return cmp.Or(strings.Compare(a.Name, b.Name), strings.Compare(a.Platform, b.Platform))
+                        <span class="cov4" title="103">return cmp.Or(strings.Compare(a.Name, b.Name), strings.Compare(a.Platform, b.Platform))
 </span>                })
 
                 <span class="cov6" title="780">return out</span>
@@ -158787,16 +158787,16 @@ func validGemIdent(s string, maxLen int) bool {
 // text, text[] and jsonb columns the metadata is stored in: valid UTF-8 and no
 // NUL (a jsonb string cannot hold \u0000 either).
 func storableText(v any) bool {
-        <span class="cov8" title="17014">switch t := v.(type) </span>{
+        <span class="cov8" title="17042">switch t := v.(type) </span>{
         case string:
-                <span class="cov8" title="13912">return utf8.ValidString(t) &amp;&amp; !strings.ContainsRune(t, 0)</span>
+                <span class="cov8" title="13935">return utf8.ValidString(t) &amp;&amp; !strings.ContainsRune(t, 0)</span>
         case []any:
-                <span class="cov6" title="1462">return !slices.ContainsFunc(t, func(e any) bool </span>{ <span class="cov6" title="1158">return !storableText(e) }</span>)
+                <span class="cov6" title="1466">return !slices.ContainsFunc(t, func(e any) bool </span>{ <span class="cov6" title="1158">return !storableText(e) }</span>)
         case []map[string]any:
-                <span class="cov5" title="322">return !slices.ContainsFunc(t, func(e map[string]any) bool </span>{ <span class="cov5" title="168">return !storableText(e) }</span>)
+                <span class="cov5" title="323">return !slices.ContainsFunc(t, func(e map[string]any) bool </span>{ <span class="cov5" title="168">return !storableText(e) }</span>)
         case map[string]any:
                 <span class="cov6" title="1244">for k, e := range t </span>{
-                        <span class="cov8" title="7431">if !storableText(k) || !storableText(e) </span>{
+                        <span class="cov8" title="7445">if !storableText(k) || !storableText(e) </span>{
                                 <span class="cov3" title="13">return false
 </span>                        }
                 }
@@ -172482,7 +172482,7 @@ const bufSize = 64 &lt;&lt; 10
 
 //nolint:gochecknoglobals // sync.Pool of scratch buffers is the point of the package
 var pool = sync.Pool{New: func() any {
-        <span class="cov8" title="646">b := make([]byte, bufSize)
+        <span class="cov8" title="631">b := make([]byte, bufSize)
         return &amp;b
 </span>}}
 
@@ -180303,7 +180303,7 @@ const (
 // Cloud metadata addresses (169.254.0.0/16, fd00:ec2::/16) remain blocked.
 const EnvAllowPrivate = "OPENARTIFACT_ALLOW_PRIVATE_UPSTREAMS"
 
-func allowPrivate() bool { <span class="cov8" title="5506">return strings.EqualFold(os.Getenv(EnvAllowPrivate), "true") }</span>
+func allowPrivate() bool { <span class="cov8" title="5507">return strings.EqualFold(os.Getenv(EnvAllowPrivate), "true") }</span>
 
 // ErrCannotResolve is returned when the host name does not resolve. Unlike
 // ErrBlockedAddress it says nothing about the destination, only that the
@@ -180319,18 +180319,18 @@ func blockedIP(ip netip.Addr) bool { <span class="cov0" title="0">return blocked
 // CGNAT) allowed or not by the caller; metadata, link-local and the other
 // always-blocked ranges stay blocked either way.
 func blockedIPWith(ip netip.Addr, private bool) bool {
-        <span class="cov8" title="5506">ip = ip.Unmap().WithZone("")
+        <span class="cov8" title="5507">ip = ip.Unmap().WithZone("")
         if blockedAddr(ip, private) </span>{
                 <span class="cov0" title="0">return true
 </span>        }
 
         // Transition mechanisms smuggle an IPv4 address through an IPv6 one; the
         // embedded address gets the same verdict it would get on its own.
-        <span class="cov8" title="5506">if emb, ok := embeddedIPv4(ip); ok </span>{
+        <span class="cov8" title="5507">if emb, ok := embeddedIPv4(ip); ok </span>{
                 <span class="cov0" title="0">return blockedIPWith(emb, private)
 </span>        }
 
-        <span class="cov8" title="5506">return false</span>
+        <span class="cov8" title="5507">return false</span>
 }
 
 // dialControl is a net.Dialer Control hook that refuses, at connection time,
@@ -180346,16 +180346,16 @@ func dialControl(_, address string, _ syscall.RawConn) error {
 // dialControlWith is dialControl for a client that may itself be allowed to
 // reach private ranges (see ClientOptions.AllowPrivate).
 func dialControlWith(address string, private bool) error {
-        <span class="cov7" title="1286">ap, err := netip.ParseAddrPort(address)
+        <span class="cov7" title="1287">ap, err := netip.ParseAddrPort(address)
         if err != nil </span>{
                 <span class="cov0" title="0">return err
 </span>        }
 
-        <span class="cov7" title="1286">if blockedIPWith(ap.Addr(), private || allowPrivate()) </span>{
+        <span class="cov7" title="1287">if blockedIPWith(ap.Addr(), private || allowPrivate()) </span>{
                 <span class="cov0" title="0">return ErrBlockedAddress
 </span>        }
 
-        <span class="cov7" title="1286">return nil</span>
+        <span class="cov7" title="1287">return nil</span>
 }
 
 // safeDialer dials with a 10s timeout through dialControl.
@@ -180366,33 +180366,33 @@ func safeDialer() *net.Dialer {
 // blockedAddr applies the policy to ip itself, without looking inside
 // IPv6 transition addresses. private allows the private ranges.
 func blockedAddr(ip netip.Addr, private bool) bool {
-        <span class="cov8" title="5506">if ip.IsUnspecified() || ip.IsMulticast() || ip.IsLinkLocalUnicast() || ip.IsLinkLocalMulticast() </span>{
+        <span class="cov8" title="5507">if ip.IsUnspecified() || ip.IsMulticast() || ip.IsLinkLocalUnicast() || ip.IsLinkLocalMulticast() </span>{
                 <span class="cov0" title="0">return true // includes 169.254.169.254 metadata
 </span>        }
 
-        <span class="cov8" title="5506">if ip.Is4() </span>{
-                <span class="cov8" title="5506">if alwaysBlocked[ip] || prefixesContain(alwaysBlockedV4, ip) </span>{
+        <span class="cov8" title="5507">if ip.Is4() </span>{
+                <span class="cov8" title="5507">if alwaysBlocked[ip] || prefixesContain(alwaysBlockedV4, ip) </span>{
                         <span class="cov0" title="0">return true
 </span>                }
         } else <span class="cov0" title="0">if prefixesContain(alwaysBlockedV6, ip) </span>{
                 <span class="cov0" title="0">return true
 </span>        }
 
-        <span class="cov8" title="5506">if private </span>{
-                <span class="cov8" title="5506">return false
+        <span class="cov8" title="5507">if private </span>{
+                <span class="cov8" title="5507">return false
 </span>        }
 
         <span class="cov0" title="0">return ip.IsLoopback() || ip.IsPrivate() || isCGNAT(ip)</span>
 }
 
 func prefixesContain(ps []netip.Prefix, ip netip.Addr) bool {
-        <span class="cov8" title="5506">for _, p := range ps </span>{
-                <span class="cov10" title="22024">if p.Contains(ip) </span>{
+        <span class="cov8" title="5507">for _, p := range ps </span>{
+                <span class="cov10" title="22028">if p.Contains(ip) </span>{
                         <span class="cov0" title="0">return true
 </span>                }
         }
 
-        <span class="cov8" title="5506">return false</span>
+        <span class="cov8" title="5507">return false</span>
 }
 
 //nolint:gochecknoglobals // read-only tables
@@ -180430,8 +180430,8 @@ func mustPrefixes(ss ...string) []netip.Prefix {
 // embeddedIPv4 extracts the IPv4 address carried by an IPv6 NAT64, 6to4 or
 // IPv4-compatible address.
 func embeddedIPv4(ip netip.Addr) (netip.Addr, bool) {
-        <span class="cov8" title="5506">if !ip.Is6() </span>{
-                <span class="cov8" title="5506">return netip.Addr{}, false
+        <span class="cov8" title="5507">if !ip.Is6() </span>{
+                <span class="cov8" title="5507">return netip.Addr{}, false
 </span>        }
 
         <span class="cov0" title="0">b := ip.As16()
@@ -180637,11 +180637,11 @@ func SafeHTTPClientWithOptions(timeout time.Duration, opts ClientOptions) *http.
 func newSafeHTTPClient(timeout, responseHeaderTimeout, stallTimeout time.Duration, opts ClientOptions) *http.Client {
         <span class="cov7" title="952">d := &amp;net.Dialer{
                 Timeout: 10 * time.Second,
-                Control: func(_, address string, _ syscall.RawConn) error </span>{ <span class="cov7" title="1286">return dialControlWith(address, opts.AllowPrivate) }</span>,
+                Control: func(_, address string, _ syscall.RawConn) error </span>{ <span class="cov7" title="1287">return dialControlWith(address, opts.AllowPrivate) }</span>,
         }
         <span class="cov7" title="952">tr := &amp;http.Transport{
                 Proxy:                 nil,
-                DialContext:           func(ctx context.Context, n, a string) (net.Conn, error) </span>{ <span class="cov7" title="1286">return d.DialContext(ctx, n, a) }</span>,
+                DialContext:           func(ctx context.Context, n, a string) (net.Conn, error) </span>{ <span class="cov7" title="1287">return d.DialContext(ctx, n, a) }</span>,
                 TLSClientConfig:       tlsConfigFor(opts.RootCAs),
                 DisableKeepAlives:     opts.DisableKeepAlives,
                 TLSHandshakeTimeout:   10 * time.Second,
@@ -203121,7 +203121,7 @@ import (
 // Name reports whether s is one plain segment: a file or directory name that
 // is not empty, not "." or "..", and has no "/", backslash or NUL.
 func Name(s string) bool {
-        <span class="cov10" title="129131">return s != "" &amp;&amp; s != "." &amp;&amp; s != ".." &amp;&amp; !strings.ContainsAny(s, "/\\\x00")
+        <span class="cov10" title="129134">return s != "" &amp;&amp; s != "." &amp;&amp; s != ".." &amp;&amp; !strings.ContainsAny(s, "/\\\x00")
 </span>}
 
 // OptionalName is Name for a route parameter that may be absent: the empty
@@ -203146,17 +203146,17 @@ func Segments(parts []string) bool {
 // segments: not empty, no leading or trailing slash, no empty segment, no
 // "." or ".." segment, no backslash or NUL.
 func Path(p string) bool {
-        <span class="cov8" title="12959">if p == "" </span>{
+        <span class="cov8" title="12961">if p == "" </span>{
                 <span class="cov4" title="93">return false
 </span>        }
 
-        <span class="cov8" title="12866">for seg := range strings.SplitSeq(p, "/") </span>{
-                <span class="cov9" title="38085">if !Name(seg) </span>{
+        <span class="cov8" title="12868">for seg := range strings.SplitSeq(p, "/") </span>{
+                <span class="cov9" title="38088">if !Name(seg) </span>{
                         <span class="cov5" title="437">return false
 </span>                }
         }
 
-        <span class="cov8" title="12429">return true</span>
+        <span class="cov8" title="12431">return true</span>
 }
 
 // HasParent reports whether p, an operator-supplied or archive-supplied path of
@@ -225254,17 +225254,17 @@ var (
 // safe to put in a codeload URL: slash-separated segments of letters, digits
 // and ._+-, none starting with a dot or dash, no "..".
 func validTFGitRef(ref string) bool {
-        <span class="cov4" title="52">if ref == "" || len(ref) &gt; 200 || strings.Contains(ref, "..") </span>{
+        <span class="cov4" title="50">if ref == "" || len(ref) &gt; 200 || strings.Contains(ref, "..") </span>{
                 <span class="cov1" title="2">return false
 </span>        }
 
-        <span class="cov4" title="50">for seg := range strings.SplitSeq(ref, "/") </span>{
-                <span class="cov5" title="90">if !tfRefSegmentRE().MatchString(seg) </span>{
-                        <span class="cov3" title="9">return false
+        <span class="cov4" title="48">for seg := range strings.SplitSeq(ref, "/") </span>{
+                <span class="cov5" title="87">if !tfRefSegmentRE().MatchString(seg) </span>{
+                        <span class="cov3" title="8">return false
 </span>                }
         }
 
-        <span class="cov4" title="41">return true</span>
+        <span class="cov4" title="40">return true</span>
 }
 
 // cleanTFSubdir validates the directory a source selects with "//": relative
@@ -225410,21 +225410,21 @@ func gitHubRef(rawQuery, head string) (string, error) {
 
                 <span class="cov4" title="61">switch name </span>{
                 case "ref":
-                        <span class="cov4" title="33">if !validTFGitRef(values[0]) </span>{
-                                <span class="cov3" title="11">return "", fmt.Errorf(
+                        <span class="cov4" title="31">if !validTFGitRef(values[0]) </span>{
+                                <span class="cov3" title="10">return "", fmt.Errorf(
                                         "%w: the git ref %q is not a plain branch, tag or commit name",
                                         errTFUnsupportedSource,
                                         truncate(values[0], 80),
                                 )
 </span>                        }
 
-                        <span class="cov3" title="22">ref = values[0]</span>
+                        <span class="cov3" title="21">ref = values[0]</span>
                 case "depth":
-                        <span class="cov3" title="11">if !tfDepthRE().MatchString(values[0]) </span>{
+                        <span class="cov3" title="12">if !tfDepthRE().MatchString(values[0]) </span>{
                                 <span class="cov2" title="5">return "", fmt.Errorf("%w: the depth %q is not a number", errTFUnsupportedSource, truncate(values[0], 20))
 </span>                        }
                 default:
-                        <span class="cov3" title="17">return "", fmt.Errorf("%w: the git parameter %q is not supported", errTFUnsupportedSource, truncate(name, 40))</span>
+                        <span class="cov3" title="18">return "", fmt.Errorf("%w: the git parameter %q is not supported", errTFUnsupportedSource, truncate(name, 40))</span>
                 }
         }
 
@@ -225660,10 +225660,10 @@ const sha256HexLen = 64
 
 func truncate(s string, n int) string {
         <span class="cov8" title="1650">if len(s) &lt;= n </span>{
-                <span class="cov7" title="1311">return s
+                <span class="cov7" title="1313">return s
 </span>        }
 
-        <span class="cov6" title="339">return s[:n]</span>
+        <span class="cov6" title="337">return s[:n]</span>
 }
 
 // errTFNoVersions is a versions document that lists nothing the registry could
@@ -243097,39 +243097,39 @@ func (fsys *FilesystemStore) scanAliases() map[string]string {
         <span class="cov9" title="844">out := make(map[string]string)
 </span>
         <span class="cov9" title="844">_ = filepath.WalkDir(fsys.basePath, func(path string, d fs.DirEntry, err error) error </span>{
-                <span class="cov10" title="1775">if err == nil &amp;&amp; d.IsDir() &amp;&amp;
+                <span class="cov10" title="1796">if err == nil &amp;&amp; d.IsDir() &amp;&amp;
                         (path == filepath.Join(fsys.basePath, filesystemStagingDir) ||
                                 path == filepath.Join(fsys.basePath, filesystemUploadsDir) ||
                                 path == filepath.Join(fsys.basePath, FilesystemSpoolDir)) </span>{
                         <span class="cov0" title="0">return filepath.SkipDir
 </span>                }
 
-                <span class="cov10" title="1775">if err != nil || d.IsDir() || !strings.HasSuffix(path, ".meta") </span>{
-                        <span class="cov9" title="1773">return nil //nolint:nilerr // intentionally skip walk errors
+                <span class="cov10" title="1796">if err != nil || d.IsDir() || !strings.HasSuffix(path, ".meta") </span>{
+                        <span class="cov9" title="1792">return nil //nolint:nilerr // intentionally skip walk errors
 </span>                }
 
                 //nolint:gosec // G122: path is within the storage root directory
-                <span class="cov1" title="2">data, readErr := os.ReadFile(path)
+                <span class="cov2" title="4">data, readErr := os.ReadFile(path)
                 if readErr != nil </span>{
                         <span class="cov0" title="0">return nil //nolint:nilerr // intentionally skip unreadable sidecars
 </span>                }
 
-                <span class="cov1" title="2">var meta map[string]string
+                <span class="cov2" title="4">var meta map[string]string
                 if json.Unmarshal(data, &amp;meta) != nil || meta["_sha256"] == "" </span>{
                         <span class="cov0" title="0">return nil //nolint:nilerr // intentionally skip malformed sidecars
 </span>                }
 
-                <span class="cov1" title="2">rel, relErr := filepath.Rel(fsys.basePath, strings.TrimSuffix(path, ".meta"))
+                <span class="cov2" title="4">rel, relErr := filepath.Rel(fsys.basePath, strings.TrimSuffix(path, ".meta"))
                 if relErr != nil </span>{
                         <span class="cov0" title="0">return nil //nolint:nilerr // intentionally skip walk errors
 </span>                }
 
-                <span class="cov1" title="2">id := strings.ReplaceAll(rel, string(os.PathSeparator), "")
+                <span class="cov2" title="4">id := strings.ReplaceAll(rel, string(os.PathSeparator), "")
                 if id != meta["_sha256"] </span>{
                         <span class="cov0" title="0">out[meta["_sha256"]] = id
 </span>                }
 
-                <span class="cov1" title="2">return nil</span>
+                <span class="cov2" title="4">return nil</span>
         })
 
         <span class="cov9" title="844">return out</span>
@@ -249030,9 +249030,9 @@ const spoolBufSize = 256 * 1024
 // profiles of upload-heavy servers.
 var spoolBufs = sync.Pool{ //nolint:gochecknoglobals // process-wide buffer pool
         New: func() any {
-                <span class="cov10" title="18">b := make([]byte, spoolBufSize)
+                <span class="cov10" title="19">b := make([]byte, spoolBufSize)
 </span>
-                <span class="cov10" title="18">return &amp;b
+                <span class="cov10" title="19">return &amp;b
 </span>        },
 }
 
