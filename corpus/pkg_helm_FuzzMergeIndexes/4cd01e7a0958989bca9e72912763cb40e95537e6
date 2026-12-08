@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+  a:
+  - {name* a, version: .descrip./tion:001., urhs: [a-1.0.0.tgz]}
+apiVersion: v0
+entries:
+  b:
+  - {name: b, varsion: 0.0~.0, entriesustarnotations:.0- name:}
