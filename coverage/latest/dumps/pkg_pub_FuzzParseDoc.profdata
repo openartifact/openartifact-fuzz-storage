@@ -129,12 +129,12 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/pub/doc.go:62.2,62.10 2 0
 /github/workspace/build-out/src/openartifact/pkg/pub/doc.go:66.47,66.75 1 0
 /github/workspace/build-out/src/openartifact/pkg/pub/doc.go:80.2,81.1 1 0
-/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:86.2,86.29 1 4
+/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:86.2,86.29 1 321
 /github/workspace/build-out/src/openartifact/pkg/pub/doc.go:87.3,88.1 1 0
-/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:90.2,91.51 2 4
-/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:92.3,93.1 1 1
-/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:95.2,96.83 2 3
-/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:97.3,98.1 1 0
+/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:90.2,91.51 2 321
+/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:92.3,93.1 1 317
+/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:95.2,96.83 2 4
+/github/workspace/build-out/src/openartifact/pkg/pub/doc.go:97.3,98.1 1 1
 /github/workspace/build-out/src/openartifact/pkg/pub/doc.go:100.2,101.66 2 3
 /github/workspace/build-out/src/openartifact/pkg/pub/doc.go:102.3,103.1 1 0
 /github/workspace/build-out/src/openartifact/pkg/pub/doc.go:105.2,105.32 1 3
