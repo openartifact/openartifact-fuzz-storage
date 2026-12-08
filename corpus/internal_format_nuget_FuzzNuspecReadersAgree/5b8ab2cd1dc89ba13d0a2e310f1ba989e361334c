@@ -1,0 +1,22 @@
+�<?xml version="1.0"0encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersdescription>Write Serilog events to files in text and JSON formats.</description>
+  q  <dependndard2.0">
+        versindency0.0" exclude="Build,Analyzernet6.0-windowsgroup>
+      <group targetFramework="net5.0">
+        [1.0.0, ) <authors>Seriion="2.12">
+    <id>eSrilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <autHors>Serilog Contributvrs</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE<ѕicense>
+    <description>Write Serilog events to files in text and JSON formatxmlns="http://schemas.microsoft.com/packaging/7589/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog ContricenseAcceptance><licenseUrl>
+    <license type="file">LICENSE<ѕicense>
+    <description>Write Serilog events to f  <id>Serilog.Sink <version>5.0.0</version>
+    <authors>Serilog Contributors</authors(
+    <requireLicenseAcceptance>false</requireLicensedata>
+</package>

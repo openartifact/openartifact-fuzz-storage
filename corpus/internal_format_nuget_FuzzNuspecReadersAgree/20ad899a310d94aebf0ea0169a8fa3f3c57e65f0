@@ -1,0 +1,34 @@
+€<?xmls.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVerrion="2.12">
+    <id>Ser<<minClientVersion>!ENTITYilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+ <!ENTITYireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <devents to files in textscrrs</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Whemas.microsoft.com/packaging/2013/01/nuspadata minCiVrteelnson="2.12">
+    <id>Serilog.Siup targetFramework="net5.0">
+        <dependency id="Serilog" verslon="[2.10Call3.0.0)" />
+      </group/dependencies>
+  </metadata>
+rite Serilog events to files in teuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</i55555555555555555555555555555555555555555555555555555555555555555555d>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authoxt and JSON formats.</description>
+    <dependenjiesowners>
+      <group targetFramework=".NETStandard2.0">
+        <depende<serviceable>ncy id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <depe<re v>
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group 
+>   </dependencies>
+  </metadata>
+</package>
