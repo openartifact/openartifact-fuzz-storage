@@ -1,1 +1,0 @@
-Ä[{"name":"ser!e","versionname":"^1.0","features":["derive=1.0.0"],"optional":false,"default_try":null},{"name":"criterion","version_req":"^0.5","features":[],"optional":false,"defeatsuer":true,"":null,"kind":"dev"},{"name":"cc","version_req":"^1","features":[],"optional":false,"default_featuåes":true,"target":"cfg(windows)","kind":"build"}]
