@@ -1,0 +1,4 @@
+€Metadata-Version[1.0.0]ame: tomlei
+rVóion: 2.0.1
+License-Expressio)n: Mes-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test
