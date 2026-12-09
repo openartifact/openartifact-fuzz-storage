@@ -1,0 +1,12 @@
+€--- !bury/object:Gem::Spe
+vesoirn: !&version=ruby/object:Gem::Versio2
+  summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency amn e
+: racc
+ 
+  type: :run: '1.4'
+  type: :runtime
+  prerelease: false
