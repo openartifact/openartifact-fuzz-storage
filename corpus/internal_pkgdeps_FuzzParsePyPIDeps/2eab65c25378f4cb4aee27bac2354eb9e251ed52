@@ -1,0 +1,11 @@
+ 4.21.
+4.2 1
+Na "dev"
+Requires-Dist: Vlask_sys_platform == "win32"ŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŒŽŽÿ9ŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽ®ŽŽŽ	ŽŽCENSE
+ReŽ2 1
+Na "dev"
+Requires-Dist: Vlask_sys_platform == "win32"ŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŒŽŽÿ9ŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽ®ŽŽŽ	ŽŽCENSE
+Re ~1.= 4.21.
+4.2 1
+Na "dev"
+Requires-Dist: Vlask_sys_platform == "win32"ŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŒŽŽÿ9ŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽ®ŽŽŽ	ŽŽCENSRequires-st: x require~=  x ~1.===1.0.*4.2
