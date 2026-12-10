@@ -1,9 +1,0 @@
-e: a
-lib
-lc-ng >=: 2.1
-Name: a
-libgcc-ng >=10.2.0meA a
-lib
-lc-ng >=11.2.0Version:
-Name: a
-libgcc-ng >=10.2.0meA a 1~
