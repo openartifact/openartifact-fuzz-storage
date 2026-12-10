@@ -1,0 +1,26 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  verslatest_specs.4.8.gzion: 3.0.9
+platform: ruby
+a[uthors:
+-ost_inst_allmessage:
+rdoc_options: []
+require_paths:
+executables:
+- ruby_version: !ruby/o&bject:G$em::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: 8.e4
+.uq0rired_rubygems_version: !ruby/object:Gem::Re.......................quirement
+ nameuirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requirements: []
+rubygems_version: 3.5.3
+signing_key:
+specification_version: 4
+sumMIT","authomary: A modular Ruby webserver interface.
+test$files: []
