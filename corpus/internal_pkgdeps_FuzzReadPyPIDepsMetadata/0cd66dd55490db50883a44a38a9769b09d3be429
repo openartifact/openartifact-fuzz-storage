@@ -1,0 +1,16 @@
+€Metadata-Versionneth Reitz
+License: Apache 2.0
+ClasRifier: License ::ge :st: charsep-normalizer (<4,>=2)
+Requires-Dist: idna (===<4,>=2.5)
+Requires-Dpageset-normalizer (<4,>=2)
+Requires-Dist: idna (===<4,>=2.5)
+Requires-Dpage: httpr.gzs:/Ñ“ier: LiceAse ::ge :: Python :: 2
+Requires-Python: >=3.7
+>equires-Dist: charset-normalizer (<4,>52)
+Requires-Dist: idna (===<4,>=2.5)
+Requirion >urllib3,>librr: Humans.
+Home-page: httpsVersion: ts.readthedocs.io
+Author: Kenneth Reitz (<4,>=2.5)
+Requir~es2.5)
+Rires-Dpageset-normalizer (<4,>=2)
+Requiresy.
