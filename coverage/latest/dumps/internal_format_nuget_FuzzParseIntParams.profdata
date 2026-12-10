@@ -13207,8 +13207,8 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1095.2,1095.34 3 0
 /github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1096.3,1097.1 1 0
 /github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1099.2,1102.4 1 0
-/github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1106.2,1106.13 1 20
-/github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1107.3,1108.1 1 7
+/github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1106.2,1106.13 1 21
+/github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1107.3,1108.1 1 8
 /github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1110.2,1111.16 2 13
 /github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1112.3,1113.1 1 7
 /github/workspace/build-out/src/openartifact/internal/format/nuget/http.go:1115.2,1115.16 1 6

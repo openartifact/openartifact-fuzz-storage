@@ -12833,15 +12833,15 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:342.2,342.57 1 350
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:343.3,344.1 1 80
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:346.2,346.22 1 270
-/github/workspace/build-out/src/openartifact/internal/format/conan/http.go:347.3,347.10 1 1293
-/github/workspace/build-out/src/openartifact/internal/format/conan/http.go:348.103,348.103 0 1173
+/github/workspace/build-out/src/openartifact/internal/format/conan/http.go:347.3,347.10 1 1377
+/github/workspace/build-out/src/openartifact/internal/format/conan/http.go:348.103,348.103 0 1257
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:350.4,350.16 1 120
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:354.2,354.13 1 150
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:362.2,363.1 1 474
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:367.2,367.26 1 1087
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:368.3,369.1 1 66
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:371.2,371.22 1 1021
-/github/workspace/build-out/src/openartifact/internal/format/conan/http.go:372.3,372.28 1 20015
+/github/workspace/build-out/src/openartifact/internal/format/conan/http.go:372.3,372.28 1 20649
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:373.4,374.1 1 25
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:377.2,377.13 1 996
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:383.2,384.1 1 0
@@ -15282,7 +15282,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/passwd/passwd.go:248.3,248.71 1 0
 /github/workspace/build-out/src/openartifact/internal/passwd/passwd.go:250.3,250.71 1 0
 /github/workspace/build-out/src/openartifact/internal/passwd/passwd.go:253.2,253.42 1 0
-/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:32.2,33.1 1 1293
+/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:32.2,33.1 1 1291
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:38.2,39.1 1 322
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:44.2,44.26 1 0
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:45.3,45.15 1 0
@@ -15291,7 +15291,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:57.2,57.13 1 418
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:58.3,59.1 1 65
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:61.2,61.44 1 353
-/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:62.3,62.17 1 666
+/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:62.3,62.17 1 664
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:63.4,64.1 1 11
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:67.2,67.13 1 342
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:75.2,75.57 1 0
