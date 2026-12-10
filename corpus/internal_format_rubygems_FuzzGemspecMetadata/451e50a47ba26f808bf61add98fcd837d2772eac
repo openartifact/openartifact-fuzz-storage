@@ -1,0 +1,7 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !Version
+  version: 1.16.2
+platfohors:
+- Mike Daquirements:
+  -   prerelease: false
