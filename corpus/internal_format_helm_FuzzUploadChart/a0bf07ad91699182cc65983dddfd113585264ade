@@ -1,0 +1,13 @@
+ 2006-1-2T15:4:5.99999 e: ngindxi
+recsption: NGINis a web server
+type: application
+version: 15.4.4
+appVersion: -0o1.2l5.3
+kubeVerphon: ">=1.19'0-0"
+ds:
+  - -ginx
+  - htdigest: eb
+home: https://bitnami.com
+icon: https://example.com/nginx.svg
+sourrds:
+  -0
