@@ -1,0 +1,7 @@
+€StorePath: /nix/store/0123456789abcdfihjlkgmnpqrsvwxyz-hello-2.1281
+URL: nar/0m
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r45rjpkp7lzfd1877wk11c9c73
+Na01s:
+i11111bbbsha256:
+Deriver: 8123456789abcdfghijklmnpqrsvwxyz-hello-2drv
+Sig: cacle.orCA1:AAAA
