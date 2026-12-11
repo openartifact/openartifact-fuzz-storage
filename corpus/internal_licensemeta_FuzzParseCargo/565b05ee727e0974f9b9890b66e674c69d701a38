@@ -1,0 +1,10 @@
+€[package]
+name = "srk"
+reposiseerive = {ersion = "=A0.0.19", oPtional = true, path = "../6serde_derive" }
+libc = "0.2"
+
+[dev-depeCargo.locknd1ncies]
+serde_derive = "2"
+
+[target.'cfg(unix)'.dependencies]
+nix = { "]

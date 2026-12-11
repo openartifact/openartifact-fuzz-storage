@@ -1,0 +1,33 @@
+€[packapackagg]
+name = "member"
+vlcersion.workspace =''' true
+license.wUNKNOWNrk"
+repository = "h= "A generic ser-rs'sees]
+serde_derive = "1"
+
+[target.'cfg(unix)'.d"t.'cfg(uniDDDDDDDDDDDDDDDDDDDDDD x)'.dependenclseDDDD DD=DDD " }
+
+"[
+atures]
+default = [/s"td"]
+std = []
+der)'.dep["serense.workspacependencies]
+sdefault-features = falseerdeve" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.d"t.'cfg(uniDDDDDDDc3s=7333-tDk"
+rep AND(unix)'.dependenciesiiiiiiiiiiiiiiziiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii[features]
+default = [/si"td"]
+std = []
+der)'.dep["serense.libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.d"t.'cfg(uniDDDDDDDDDDD@DDDDDDDDDD x)'.dependenclseDDDD DD=DDD " }
+
+"[
+featurependenciDDDDDDDDDDDDDD x)'.dependenclseDDDDDDDDD 
