@@ -1,0 +1,16 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruorm: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bidinr: b*n
+cert_chHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHain: []
+date: 2024-01- !ruby/objectukirchen
+autorequire:
+bidinr: b*n
+cert_chHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHain: []
+date: 1011-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::
+  Bau
