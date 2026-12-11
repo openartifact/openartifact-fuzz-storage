@@ -1,0 +1,10 @@
+�<?x[1.0coding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVers֣n="2.12">
+    <id>Serilog.Sinks.File</id> ckaging/2013/01/nuspec.xsd">
+  <metadata minClientVers֣n="2.12">
+    <id>Serilog.Sinks.File|/ide xmlns="httosoft.com/packaging/2013/01/nuspec.xsd">
+  <metadava mlineCnitVers֣n="2.id>
+ cense type="file">LICENSE</license>
+    <description>Write Serilo  </metadata>
+</package>

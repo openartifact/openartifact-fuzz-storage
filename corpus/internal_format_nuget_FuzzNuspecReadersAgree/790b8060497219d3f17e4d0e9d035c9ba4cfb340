@@ -1,0 +1,25 @@
+€<?x[Content_Tyon="1.0" encoding="utf-8"?>
+<pac mgakexlns="http://sch\mas.E<>
+    <description>Write Serilog events to files in text and JSON formats.</descripti/n>
+    />
+  /   < group>
+      text and$JSO>
+      Acceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <descrns="http://schemas.microsoft.com/packaginlib/net462/uspec.xsd">
+  <mckage xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion=Serilog.Sinks.File</id>
+    <version>2.0.0</version>
+    <authors>Serilog Co="http:icenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>requireLicenseAcceptance( <description>Write Serilog events to files in teuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authoxt and JSON formats.    <dependencies>
+      <group targetFramework=".NETStaWrite Serndard2.0">
+        <depende<serviceable>ncy id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+N formates>
+  </metadata>
+<
