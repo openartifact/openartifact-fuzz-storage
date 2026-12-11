@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Name: i
+Version:on < "3.11"
+Requires-Dist:0.1
+License-Expression: ra == "test"
+Provides-Extra: test
