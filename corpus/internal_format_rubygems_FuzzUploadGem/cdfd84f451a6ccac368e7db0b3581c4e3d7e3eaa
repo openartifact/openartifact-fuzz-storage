@@ -1,0 +1,17 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: metadata:
+rs:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chametadata:
+e: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby%2F/object:Getest
+  requiremenion
+      version: '0'
+re    reqver interface.
+test_files: []
