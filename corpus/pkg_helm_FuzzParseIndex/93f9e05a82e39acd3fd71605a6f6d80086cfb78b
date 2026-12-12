@@ -1,0 +1,10 @@
+€apiVersion: v1
+generapp:
+  - name: app
+    version: 1. Test
+    urls:
+    - app-1.s://mirror.example/gggggggntries: z[5]ggggggggggggggggggggggapp-1.0.0.tgz
+  - s:
+    - oci:./registry.examggggggggggggggggapp-1.0.0.tgz
+  - s:
+    - oci:./registry.example/gone:1.0.0
