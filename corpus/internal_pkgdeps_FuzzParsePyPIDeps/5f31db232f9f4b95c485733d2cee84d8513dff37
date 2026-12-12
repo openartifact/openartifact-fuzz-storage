@@ -1,0 +1,28 @@
+€Metadata-Version: 2.1MN€
+etadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkgssion:€Metadata-VersLanguage :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x>=1.7
+Requires-Dist: char (<8uires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3"
+reque32"ing Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ;
+License-File: LICENSE
+Res-ocks'
+Requires-Dist: colorama ; sys_ðlatform == "win16" and python_version >= "is4
+ 3.8"
+Provides-Extra: socks
+
+Requs4
+ 3.8"
+Providle HTTP library.
