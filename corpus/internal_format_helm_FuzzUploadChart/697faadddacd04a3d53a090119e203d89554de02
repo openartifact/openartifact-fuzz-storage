@@ -1,0 +1,12 @@
+€apiVersientrieson: v2
+na:
+  - nginx./ - http
+  -
+home: https://bitna*mi.com
+icon: https://exam$ple.com/nginx.svg
+sources:
+     url: httpJs://github.com/bitnami/charts
+dependencies:
+  - name: common
+    verstions:
+  category: Infrastructure
