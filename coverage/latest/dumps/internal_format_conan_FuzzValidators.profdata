@@ -12891,7 +12891,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:367.2,367.26 1 1081
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:368.3,369.1 1 66
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:371.2,371.22 1 1015
-/github/workspace/build-out/src/openartifact/internal/format/conan/http.go:372.3,372.28 1 19941
+/github/workspace/build-out/src/openartifact/internal/format/conan/http.go:372.3,372.28 1 19890
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:373.4,374.1 1 25
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:377.2,377.13 1 990
 /github/workspace/build-out/src/openartifact/internal/format/conan/http.go:383.2,384.1 1 0
@@ -15336,7 +15336,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/passwd/passwd.go:248.3,248.71 1 0
 /github/workspace/build-out/src/openartifact/internal/passwd/passwd.go:250.3,250.71 1 0
 /github/workspace/build-out/src/openartifact/internal/passwd/passwd.go:253.2,253.42 1 0
-/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:32.2,33.1 1 1285
+/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:32.2,33.1 1 1284
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:38.2,39.1 1 320
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:44.2,44.26 1 0
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:45.3,45.15 1 0
@@ -15345,7 +15345,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:57.2,57.13 1 416
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:58.3,59.1 1 65
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:61.2,61.44 1 351
-/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:62.3,62.17 1 662
+/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:62.3,62.17 1 661
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:63.4,64.1 1 11
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:67.2,67.13 1 340
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:75.2,75.57 1 0

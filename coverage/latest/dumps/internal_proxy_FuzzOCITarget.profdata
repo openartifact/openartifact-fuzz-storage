@@ -18532,8 +18532,8 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/proxy/oci.go:663.3,663.73 1 0
 /github/workspace/build-out/src/openartifact/internal/proxy/oci.go:666.2,666.13 1 0
 /github/workspace/build-out/src/openartifact/internal/proxy/oci.go:674.37,674.82 1 0
-/github/workspace/build-out/src/openartifact/internal/proxy/oci_auth.go:59.2,60.32 2 429
-/github/workspace/build-out/src/openartifact/internal/proxy/oci_auth.go:61.3,62.1 1 279
+/github/workspace/build-out/src/openartifact/internal/proxy/oci_auth.go:59.2,60.32 2 436
+/github/workspace/build-out/src/openartifact/internal/proxy/oci_auth.go:61.3,62.1 1 286
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_auth.go:64.2,65.1 2 150
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_auth.go:66.2,66.39 2 150
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_auth.go:68.3,68.35 1 4
