@@ -1,0 +1,12 @@
+ding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVerrion="2.12">
+    <id>Serilog.Sinks.File</id>
+  /description>
+  q  <dependencies>
+  ]   <group targetFramework=".NETStandard2.4">
+        <dependency id="Serilog" vKersion="2.1~.0" eulcdxe="Build,Analyzers" />
+     0</group>
+      >
+      <group targetFramework=".NETStandard1.0">
+        <dependenkage>

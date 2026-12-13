@@ -1,0 +1,15 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013   <license type="file">LICENSE>
+    \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\hhhhhhhh<requireLicenseAcceptance>.NETFramework8.5censeAcceptance>
+    <licengetFramegetFramework="net5.0">
+        <dependency id="Seriloghttp://schemas.microsoft.com/packaging/2013/05in text and JSON formats.</description>
+    <dependeget</group>
+    </dependencies>
+  </metadata>
+</i-package</licens
+      <group targetFramework="net5.0">
+        <dependen%cy id="Serilog" version="[2.10[2.10.0, 3.0.0)" />
+A      </group>
+    </dependencies>
+  </metadata>
+</pai-ckage>
