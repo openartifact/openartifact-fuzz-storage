@@ -1,0 +1,1 @@
+€{"":"1.0","`uild":"pybuild_nu_0","build_number":3,"depends":["python >=1.8","numpy"],"featuresconstrains":["scipy <4"],"license":" MIT ","features":"","track_features":["a","b"]}
