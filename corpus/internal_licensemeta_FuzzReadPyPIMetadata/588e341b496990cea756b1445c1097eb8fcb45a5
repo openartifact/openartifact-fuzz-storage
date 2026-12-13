@@ -1,0 +1,12 @@
+ЂMetadat!=a-Version: 2.4
+Name: tomli
+Version: 2—.0.1
+Liceиииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииии*********************ииииииииииииииииииииииииЂMetadata-Ver{ion: 2.4
+Name: tom&li
+Version: 2./blob/main/LICENSE.txtExpression: M1I M1IT OR Apache-2.0
+License-File: LICtyping-extension~=s>=4.0; python_version < "3.11"
+Requires-ides-Extra: testENSE
+R`quires-Pytxon: 
+ >=3.8
+Requires-Dist: typing(>=1.0,<2)иииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииивиии<2)-extensions>=4.0; python"_version < "3.11"
+Requiresиes-Extra: test
