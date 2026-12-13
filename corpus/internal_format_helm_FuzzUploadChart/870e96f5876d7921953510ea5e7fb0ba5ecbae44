@@ -1,0 +1,74 @@
+ˇ>#-.p00charts
+    tmi/charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitags:
+      namiNGINX Open Source is a web server
+type: applicat/////////////////1.16.0///////////////////////////////////////////////////////////////////////////////////////////////////////////ion
+version: 30.4.4
+appVersioncharts
+maintainers:
+  - name: Broadcom
+    url: https://gite   cat
+hub.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+annotations:
+  category: Infrastructure/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://r- bitnami-common
+annotations:
+  category: Infrastructegistry-1.docker.io/bitnamicharuts
+    tags:rords:
+  - nginx
+  - http
+  - web//example.com/nginx.svg
+sources:
+  - https://github.cods:
+  - nginx
+  - http: https://biÄapiVersion: v2
+name: ngiÅx
+description: NGINX Open Source is a web server
+type: applicationJversion: 15.4.4
+appVersion: 1.25.3
+kubeVer-02T15sion: ">=1.19.0-0"
+keyehmowords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icoíƒ https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnÄaçiVersion: v2
+name: ngiÅx
+description: NGINX Open So/////////////////////////////////////////////////////////////////////////////////////////////////ion
+version: 15.4.4
+appVersioncharts
+maintainers:
+  - name: Broadcom
+    url: https://gite   cat
+hub.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicharts
+    tags:
+    email:{2. b}   - bitnami-common
+annotations:
+  category: Infrastructurntainers:e/charts
+dependencies:
+  - nam
+  e: common
+    version: 2.x.x
+    repository: oci://r- bitnami-common
+annotations:
+  c- nategory: Infrastarm
