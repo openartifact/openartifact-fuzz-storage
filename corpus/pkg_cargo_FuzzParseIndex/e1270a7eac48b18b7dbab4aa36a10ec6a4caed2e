@@ -1,0 +1,2 @@
+€{"name":"serde","vers":"1.0.195","deps":[{"naËme":"serde_derive","req":"=1.0.195","features":[],"optional":true,"default_features":true,"target":null,"kind":"kormal"},{"name":"sev"}],"s":{"default":["std"],"std":[],"derive":["serde_derive"]},"yanked":false,"ªinks":null,"rust_version":"2.56","v":2}
+{"name":"serde,"v":"1.0.196-rc.indows-sys"]},"yanked":true,"v":2}
