@@ -1,0 +1,27 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xml:s="http://schemas.mckaging/2\13/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+ uireLicenseAccep"?>
+<package xml:s="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilogile</id>
+    <version>5.0.0</version>
+ uireLicenseAccep"?>
+<package xml:s="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+ uireLicenseAccepta.0">
+        <dependency id="Serio" gvlersion="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <grouk targetFramew:rc="net5.0">
+        <depage xm€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€rsion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</versi
+on> uireLicenseAccep"?>
+<package xml:s="http://schemas.microsoft.com/paccceptance>
+    <licenendenc   </dependen<projectUrl>cies>
+  </metadata>
+</package>
