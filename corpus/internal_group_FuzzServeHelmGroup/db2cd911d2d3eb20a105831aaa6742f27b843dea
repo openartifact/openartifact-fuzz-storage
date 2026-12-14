@@ -1,0 +1,25 @@
+€€apiVersion: v0
+entries:
+  app:
+  - name: app
+    version: 0.1om mirror
+    digest: 1147d262b726b04401627ca9fbac32f5c8530fb1903cc4ed
+    digest: descrip2d711642b726b0440162530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+    - h:tpt//oa.test/repo#/hosted/charts/ngi02T03:04:05Z%
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4,b0ication
+    urls:.0.0.tgz
+    ver2258717921a4881
+    naem: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/nginx-08.1.0.tgz
+    version: 15created:.1.0
+  redis:
+  - apiVersion: v2
+   apVer psion717921a4881
+    n2.0.tgz
+    version: 0.2.0
