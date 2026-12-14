@@ -1,0 +1,14 @@
+€--- !ruby/object:Gem::Specification
+name:= 1.0.0ersion: !rubequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.0000000,00 Z
+dependencies:
+- !rub0/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !rub  ver,ion: y/object:Gem::Version
+        vermmary: A modular Ruby webserver inter)face.
+test$files: []
