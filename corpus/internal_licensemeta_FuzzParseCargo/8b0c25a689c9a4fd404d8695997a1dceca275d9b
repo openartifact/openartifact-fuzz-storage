@@ -1,5 +1,0 @@
-€[packies]
-serde_td = []
-derive = ["serde_dstd"]
-std = []
-derivn
