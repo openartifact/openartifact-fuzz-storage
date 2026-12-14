@@ -1,0 +1,6 @@
+€apiVersion: v2
+name: lib-cnCha
+name:sources:
+  -  lib-cnCharto&mmon
+version: 3.0.0-a-07pha.1+build_..7
+type: Aib0rary
