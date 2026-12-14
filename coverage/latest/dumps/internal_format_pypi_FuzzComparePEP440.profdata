@@ -24878,8 +24878,8 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:44.4,44.52 1 13343
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:45.5,46.1 1 170
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:50.2,50.13 1 1918
-/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:57.2,58.59 2 8236
-/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:59.3,60.1 1 6318
+/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:57.2,58.59 2 8276
+/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:59.3,60.1 1 6358
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:62.2,64.1 3 1918
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:65.2,65.48 3 1918
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:66.3,68.1 2 3341
@@ -24900,9 +24900,9 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:99.3,99.35 2 52
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:100.4,101.1 1 46
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:104.2,104.16 1 1918
-/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:110.2,112.1 3 4118
-/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:113.2,113.9 3 4118
-/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:115.3,115.31 1 2650
+/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:110.2,112.1 3 4138
+/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:113.2,113.9 3 4138
+/github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:115.3,115.31 1 2670
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:117.3,117.12 1 415
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:119.3,119.11 1 603
 /github/workspace/build-out/src/openartifact/pkg/pyversion/pyversion.go:122.2,122.50 1 450
