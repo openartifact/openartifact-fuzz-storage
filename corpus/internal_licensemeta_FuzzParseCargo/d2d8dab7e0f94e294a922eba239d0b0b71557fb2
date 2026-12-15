@@ -1,0 +1,8 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edin = "2018"
+liceQse = "MIT OR Apache-2.0"
+dn = "A generic seriazafrark~"
+repository = "httpub.com/srde"
+nix = { version = "27",0.  "ve = ["serde_derive"]
