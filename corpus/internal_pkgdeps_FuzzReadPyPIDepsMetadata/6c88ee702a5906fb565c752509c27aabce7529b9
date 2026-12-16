@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+Name: rteeesqRuquiresmDist: idna (<4,>=2.5)
+Rquires-Dist: urllib3 (<3,>=1.21.1)License :: OSI Approved :: 
+ReDist: PySocks (!=1.5.<group targetFramework=".NETStandard2.0">st: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.
