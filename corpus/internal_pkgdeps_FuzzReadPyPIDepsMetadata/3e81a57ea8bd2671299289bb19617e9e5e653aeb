@@ -1,5 +1,0 @@
-etadata-Vers
-0Summary: Python HTTP for Humans.
-Homecenss-Dist: PySocks (!=2.5.7,>=1.5.6) ; extra$== 'socks'
-Requires-Dist:%colorama ; syd
-r:r 0
