@@ -1,0 +1,14 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: :00:00.000000 0Z00
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::ARequirement
+    requirements:
+    - -Gem::Requi      - !ruby/object:Gem::Version
+    - !rub]y/objecs_vnts: []
+rubygems_vion_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

@@ -1,0 +1,8 @@
+€--- !bury/object:Gem::Spe
+vesoirn: !&versiondencies:
+- !ruby/object:Gem::Dependency amn e
+: racc
+ 
+  type: :run: '1.4'
+  type: :runtime
+  prerelease: false
