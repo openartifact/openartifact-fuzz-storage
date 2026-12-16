@@ -1,9 +1,0 @@
-€Metadata-Versir.bz2-&ebz2 2.31.0
-Summary: Python HTTP for sn :: 3
-Requires-Python: >=3.7
-Requires-Dist: charset-normalizer (<4,>=2)
-Requires-Dist: idna (<4,>=2.5)
-Requires-Dist: urllib3 (<3,>=n: >=3.7
-Requires-Dist: charset-normalizer (<4,>=2)
-Requires-Dist: idna (<4,>=2.5)
-Requiren :: 3name":
