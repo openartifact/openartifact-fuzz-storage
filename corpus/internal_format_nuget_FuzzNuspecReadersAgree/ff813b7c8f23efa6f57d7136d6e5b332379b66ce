@@ -1,0 +1,36 @@
+?>
+<package xmlns="http://schemas.microsoft.com/capkaging/2012/01/nuspilog" version="[://schem/01/nuspilog" version="[://schemas.micrp://schemas.microsoft.com/capkaging/2012/01/nus/schemas.microsoft.com/capkaging/2012/01/nuspilog" version="[://schem/01/nuspilog" version="[://schemas[1.0, 2.0)chemas.microsoft.com/capkaging/2.12/01/nuspilog" version="[://schem/01/nuspilog" version="[://schemas.microsoft.m/capkakaging/2012/01/nuspilog" version="[://schem/01/nuspilog" version="[://schemas.micrp://schemas.microsoft.com/capkaging/2012/01/nus/schemas.microsoft.com/capkaging/2012/01/nuspilog" version="[://schem/01/nuspilog" version="[://schemas[1.0, 2.0)chemas.microsoft.com/capkaging/2.12/01/nuspilog" version="[://schem/01/nuspilog" version="[://schemas.microsoft.m/capkaging/2013/01/nuspilog" version="[2.10.0, 3.0.0)" />
+      </grou </dependencies>
+ ies
+ies>s>
+  1/nuspilog" version="[://sch//schemas.microsoft.m/capkaging/2013/01/nuspilog" version="[2.10.0, 3.0.0)" >/    
+  </grou </dependencies>
+ ies
+ies>s>
+  1/nuspilog" version="[://schem/01/nuspging/2013/01/nuspilog" version="[2.10.0, 3.0.0)" />
+      </grou </dependencies>
+ ies
+ies>s>
+  1/nuspilog" version="[://sch//schemas.microsoft.m/capkaging/2013/01/nuspilog" version="[2.10.0, 3.0.0)" >/    
+  </grou </dependencies>  <dependency id="Serilog" version="[2.10.0,<metadata minClientVersion="2.12">ependencies>
+  </metadon>5.0.0</version>
+   uspec.xsd">
+  <metadata minClientVerrion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog ContributorsQ/authors>
+ <!ENTITYireLicenseAcceptance>[false</requireLicenseAnet8.0nce>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text andk="net6.0">
+        <dependency id="Serilog" version="[2.10.0,<metadaCitlanm ientVersion="owsgro<description>oup targetFramework="net5.0">
+        <dependen <authors>Serilog Contributors</authors>
+    <requireLice<![CDATA[ance>false</requireL;censeAcceptance>
+    <licensep://schettttttttttttttttttttt_rels/.relspe="file">LICENSE</license>
+    <description>Write Ser=ilog events to files in text and JSON f>LICENSE</license>
+    <description>Write Ser=ilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <depende
+ ies
+ies>s>
+  1/nuspilog" version="[://schem/01/nuspilog" version="</package>
