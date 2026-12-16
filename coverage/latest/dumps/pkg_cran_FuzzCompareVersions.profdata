@@ -293,9 +293,9 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/cran/version.go:29.3,30.1 1 8
 /github/workspace/build-out/src/openartifact/pkg/cran/version.go:32.2,33.1 2 104
 /github/workspace/build-out/src/openartifact/pkg/cran/version.go:34.2,34.24 2 104
-/github/workspace/build-out/src/openartifact/pkg/cran/version.go:35.3,35.21 1 1247
-/github/workspace/build-out/src/openartifact/pkg/cran/version.go:37.4,37.12 1 1048
-/github/workspace/build-out/src/openartifact/pkg/cran/version.go:39.4,39.14 1 185
+/github/workspace/build-out/src/openartifact/pkg/cran/version.go:35.3,35.21 1 1221
+/github/workspace/build-out/src/openartifact/pkg/cran/version.go:37.4,37.12 1 1026
+/github/workspace/build-out/src/openartifact/pkg/cran/version.go:39.4,39.14 1 181
 /github/workspace/build-out/src/openartifact/pkg/cran/version.go:41.4,41.16 1 14
 /github/workspace/build-out/src/openartifact/pkg/cran/version.go:45.2,45.19 1 90
 /github/workspace/build-out/src/openartifact/pkg/cran/version.go:55.2,55.25 1 142

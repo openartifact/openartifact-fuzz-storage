@@ -15465,10 +15465,10 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:110.2,110.80 1 241
 /github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:119.22,119.64 1 482
 /github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:122.2,122.13 1 482
-/github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:123.3,124.1 1 121
-/github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:126.2,126.28 1 361
+/github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:123.3,124.1 1 124
+/github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:126.2,126.28 1 358
 /github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:127.3,128.1 1 0
-/github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:130.2,131.28 2 361
+/github/workspace/build-out/src/openartifact/internal/ocimanifest/refs.go:130.2,131.28 2 358
 /github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:29.2,30.16 2 0
 /github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:31.3,32.1 1 0
 /github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:34.2,34.64 1 0

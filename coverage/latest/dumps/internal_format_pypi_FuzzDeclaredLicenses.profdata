@@ -12743,7 +12743,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:39.2,39.36 1 0
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:40.3,41.1 1 0
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:43.2,43.11 1 0
-/github/workspace/build-out/src/openartifact/internal/format/base/spool.go:48.2,50.1 2 7
+/github/workspace/build-out/src/openartifact/internal/format/base/spool.go:48.2,50.1 2 5
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:69.2,69.18 1 287
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:70.3,71.1 1 0
 /github/workspace/build-out/src/openartifact/internal/format/base/spool.go:73.2,74.27 2 287
@@ -13078,8 +13078,8 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/pypi/http.go:596.3,597.1 1 28
 /github/workspace/build-out/src/openartifact/internal/format/pypi/http.go:601.2,601.47 1 287
 /github/workspace/build-out/src/openartifact/internal/format/pypi/http.go:602.3,602.44 1 574
-/github/workspace/build-out/src/openartifact/internal/format/pypi/http.go:603.4,603.68 1 86458
-/github/workspace/build-out/src/openartifact/internal/format/pypi/http.go:604.5,605.1 1 287
+/github/workspace/build-out/src/openartifact/internal/format/pypi/http.go:603.4,603.68 1 82382
+/github/workspace/build-out/src/openartifact/internal/format/pypi/http.go:604.5,605.1 1 286
 /github/workspace/build-out/src/openartifact/internal/format/pypi/http.go:609.2,609.12 1 287
 /github/workspace/build-out/src/openartifact/internal/format/pypi/simple.go:49.2,50.1 2 0
 /github/workspace/build-out/src/openartifact/internal/format/pypi/simple.go:51.2,51.26 2 0

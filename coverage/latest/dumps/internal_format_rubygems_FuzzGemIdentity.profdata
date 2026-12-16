@@ -13012,7 +13012,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:977.2,977.65 1 330
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:978.3,979.1 1 63
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:981.2,981.22 1 267
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:982.3,982.28 1 3076
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:982.3,982.28 1 3070
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:983.4,984.1 1 4
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:987.2,987.13 1 263
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:994.2,994.23 1 0
