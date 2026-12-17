@@ -1,0 +1,9 @@
+# l:
+  - {name: enternal, version: 1.0.0, urls: [internal-rel="prev"1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: elsewhere, versirls: [internal-rel="prev"1.0.0.tgz]}
+apiVersion: v1
+entries:
+  intern 
