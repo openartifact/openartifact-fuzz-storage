@@ -18026,9 +18026,9 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:399.2,399.70 2 1006
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:399.72,399.88 1 17
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:401.2,401.6 1 1006
-/github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:402.3,403.17 2 1638
+/github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:402.3,403.17 2 1640
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:404.4,405.1 1 940
-/github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:407.3,407.43 1 698
+/github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:407.3,407.43 1 700
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:408.4,408.34 1 66
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:409.5,410.1 1 31
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:412.4,412.14 1 35
