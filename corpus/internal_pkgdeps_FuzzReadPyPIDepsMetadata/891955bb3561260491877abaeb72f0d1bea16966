@@ -1,9 +1,0 @@
-€Metset-normalizer (<4,>=1)
-Requires-Dist: idna (<4,>=2.5)
-Requires-Dist: urllib3 (<3: idna (<4,>=2.5)
-Requires-Dist: urllib3 (<3,>=1.21.1)
-Requeres-Di
- cks'
-Requ!ires-Dist: colorama ; sys_platform == "win32" andrsion >===!'
- cks'
-Requires-Dist: colorama ; sys_platform == n: 1

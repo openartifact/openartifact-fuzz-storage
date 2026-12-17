@@ -1,10 +1,0 @@
-€Metadata-[ild_$
- /from conan import Cona2.0
-Classifier.7
-Requires-Dist: charset=2)(
-Requires-Dist: idna (<4,>=2.5)
-Requires-Dist: urllib3 (<3,>=1.21.1)
-Requ (cks'
-Requires-Dist: colorama ; _platform == "win32" and pxthon_vecls
-
-Requests is a silple HnFilecc-ng 1>=11.2.s 1
