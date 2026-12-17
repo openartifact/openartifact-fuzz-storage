@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+Name: rteeesqRuquiresmDist: idna (<4,>=2.5)
+Rquires-Dist: urllib3 (<3,>=1.21.1)Licenseon >= "3.8"
+Pr+ovides-Extra: socks
+
+Requests is a simple HTTP library.
+    requires = 
