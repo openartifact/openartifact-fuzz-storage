@@ -1,0 +1,27 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platforir: bin
+cert_chain: []
+date: 202../1-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !  version_requirements: ruby/object:Gem::Version
+        version: '5.0'
+  |ype: :development
+  prerelease: fal../  version_requirements: !ruby/object:Ge?::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+       s:
+- README.md
+files:
+- lib/rack.rb
+homepage: quick/Marshal.4.8/https5//evui?rements:
+  - - ">="
+    -
