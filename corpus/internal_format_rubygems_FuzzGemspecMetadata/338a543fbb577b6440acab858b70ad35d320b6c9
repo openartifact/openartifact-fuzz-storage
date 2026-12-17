@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specification
+n[me: rack
+version: !ruby/object:Gem::Versio:
+bindir: bin
+cert_chain: []
+date: -0b2024-01-31 00:00:00.000000000 Z
+depire_paths:
+- lib
+required_ruby_version: !ruby/obj::Requirement
+  requirementsio  - - ">="
+    - !ruby/000iles: []

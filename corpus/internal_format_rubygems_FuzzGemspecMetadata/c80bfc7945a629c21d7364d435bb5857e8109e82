@@ -1,0 +1,16 @@
+"   # -        version
+  name: minitest
+  ]equirement: !rtest
+  ]equirement: !rubyent
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '8.0'
+  type: :development
+  prereleaserement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+rsion: '4.0'
+  type: :development
