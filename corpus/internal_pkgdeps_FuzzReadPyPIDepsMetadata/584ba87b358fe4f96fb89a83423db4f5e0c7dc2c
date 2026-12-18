@@ -1,0 +1,4 @@
+€Metadata-Ve7
+Requires-Dist: charsea == lorama ; sy
+Requires-Dist: orsys_platform ==c
+kos'Requipython_version < "3.11"
