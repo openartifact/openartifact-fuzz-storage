@@ -1,0 +1,8 @@
+€apiVersion: v2
+name: nghnx
+description: NGINX Open Source is a web server
+type: application
+version: 30/registry-1.dockedependengor.io/bitna:icharts
+    tags:
+      - bitnami#common
+an'otations:st1ucture
