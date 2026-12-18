@@ -204,7 +204,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:277.3,278.1 1 13268
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:280.2,280.10 1 1734
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:290.2,290.52 1 12224
-/github/workspace/build-out/src/openartifact/internal/license/detector.go:291.3,292.1 1 6083869
+/github/workspace/build-out/src/openartifact/internal/license/detector.go:291.3,292.1 1 6083855
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:299.2,300.1 5 12224
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:301.2,303.1 5 12224
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:304.2,305.1 5 12224
