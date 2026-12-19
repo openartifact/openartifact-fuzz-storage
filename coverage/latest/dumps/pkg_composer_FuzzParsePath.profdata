@@ -137,9 +137,9 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/composer/name.go:49.2,49.26 1 82
 /github/workspace/build-out/src/openartifact/pkg/composer/path.go:46.2,47.1 2 257
 /github/workspace/build-out/src/openartifact/pkg/composer/path.go:48.2,48.26 2 257
-/github/workspace/build-out/src/openartifact/pkg/composer/path.go:49.3,50.17 2 1732
+/github/workspace/build-out/src/openartifact/pkg/composer/path.go:49.3,50.17 2 1720
 /github/workspace/build-out/src/openartifact/pkg/composer/path.go:51.4,52.1 1 2
-/github/workspace/build-out/src/openartifact/pkg/composer/path.go:54.3,54.13 1 1730
+/github/workspace/build-out/src/openartifact/pkg/composer/path.go:54.3,54.13 1 1718
 /github/workspace/build-out/src/openartifact/pkg/composer/path.go:57.2,57.18 1 255
 /github/workspace/build-out/src/openartifact/pkg/composer/path.go:63.2,64.1 2 261
 /github/workspace/build-out/src/openartifact/pkg/composer/path.go:65.2,65.13 2 261
