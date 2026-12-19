@@ -1,1 +1,0 @@
-€{"":"1.0","build":"py_0","builmber":1,"depends":["repodata.json.zstmpy"],"constrains":["scipy <2"],"license":" MIT ","license_family":"MIT","noarch":"python","timestamp":3400000000246,"arch":null,"platform":"linux","features":"","track_features":["a","b"]}
