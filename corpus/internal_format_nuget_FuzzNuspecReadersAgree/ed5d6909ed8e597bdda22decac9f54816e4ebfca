@@ -1,0 +1,40 @@
+€<?xml version="1.0".NETFramework4.5 encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuhhhhhhhhntVersion="2.12">ependencies>.12">
+   n="[2.10.0,<metadata minClientVersion="2.12">ependencies>
+  </metadon>5.0.0</version>
+   uspec.xsd">
+  ance>
+    <license type="file">LICENSE</licens
+      <group targetFramp://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="4.12">
+    <id>Serilog.Sinks.Fil/>ie<d
+    <versin>
+   uspec.xsd">
+  <metadata minClientVerrion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <autho <hemas.microsoft.com/packaging/2013/01</metadata>/nuspec.xsd">
+  <metadata minClientVersi*n=roup>
+      <group targetFramework="net6.0">
+        <dependency id="Serilog" version="[2.10.0,<metadata minClientVersion="2.12">ependencies>
+  </metadon>5.0.0</version>
+   uspec.xsd">
+  ance>
+    <license type="file">LICENSE</licens
+      <group targetFramp://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="4.12">
+    <id>Serilog.Sinks.Fil/>ie<d
+    <versin>
+   uspec.xsd">
+  <metadata minClientVerrion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+ <!ENTITYireLicenseAcceptance>[false</requireLicenseAnet8.0nce>
+    <license type="file">LICENSE</license>
+    <des
+  </metadon>5.0.0</version>
+   uspec.xsd">
+  ance>
+    <license type="file">LICENSE</lileaseNotes>a>
+</package>
