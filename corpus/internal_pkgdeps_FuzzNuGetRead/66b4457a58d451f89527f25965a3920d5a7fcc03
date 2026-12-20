@@ -1,0 +1,14 @@
+€€<?xml version="1.0" encoding="u?>
+<package xmlns="http:/">
+  <mevadata>
+    <id>Newtonsoft.Json</id>
+    <version>10.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <lihttp://www.apache.org/licenses/LICENSE-2.0.htmlcenseUrl>nttps://licenses.nuget.org/MIT</licenseUprojectUrl>
+.0)" exclude="Build,Analyzers  </group>
+      />
+    </depe   </dependencies>
+  </metadata>
+</pŸžkage>
+lib/net6.0/a.dll
