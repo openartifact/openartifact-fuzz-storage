@@ -12700,11 +12700,11 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/conda/index.go:258.2,259.1 2 226
 /github/workspace/build-out/src/openartifact/internal/format/conda/index.go:260.2,260.24 2 226
 /github/workspace/build-out/src/openartifact/internal/format/conda/index.go:261.3,262.17 2 333
-/github/workspace/build-out/src/openartifact/internal/format/conda/index.go:263.4,264.1 1 131
-/github/workspace/build-out/src/openartifact/internal/format/conda/index.go:266.3,266.48 1 202
+/github/workspace/build-out/src/openartifact/internal/format/conda/index.go:263.4,264.1 1 129
+/github/workspace/build-out/src/openartifact/internal/format/conda/index.go:266.3,266.48 1 204
 /github/workspace/build-out/src/openartifact/internal/format/conda/index.go:267.4,267.12 1 155
-/github/workspace/build-out/src/openartifact/internal/format/conda/index.go:270.3,271.17 2 47
-/github/workspace/build-out/src/openartifact/internal/format/conda/index.go:272.4,273.1 1 36
+/github/workspace/build-out/src/openartifact/internal/format/conda/index.go:270.3,271.17 2 49
+/github/workspace/build-out/src/openartifact/internal/format/conda/index.go:272.4,273.1 1 38
 /github/workspace/build-out/src/openartifact/internal/format/conda/index.go:275.3,275.11 1 11
 /github/workspace/build-out/src/openartifact/internal/format/conda/index.go:278.2,278.12 1 48
 /github/workspace/build-out/src/openartifact/internal/format/formattest/formattest.go:40.34,40.81 1 0
