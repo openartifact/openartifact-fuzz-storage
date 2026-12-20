@@ -1,0 +1,4 @@
+€€apiVersion: v1
+entries:
+  internal:
+  - dists/{name: other, versimaintainers:on: 1.0.0, urls: [othe.tgz]}
