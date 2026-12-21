@@ -1,0 +1,7 @@
+€<?xml version="1.0" encversion="1.0" encp targetFramework=".NETStandard2.0">
+        <depe:dency idersion="2.10.0" exclude="Build,Analyz]rs" />
+      </group>
+ <group targetFramework="net5.0">
+        <dependency id="Se
+      </group>
+    </dep/package>
