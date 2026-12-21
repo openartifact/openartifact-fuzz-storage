@@ -280,9 +280,9 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/cran/path.go:228.2,228.45 1 40
 /github/workspace/build-out/src/openartifact/pkg/cran/path.go:229.3,230.1 1 1
 /github/workspace/build-out/src/openartifact/pkg/cran/path.go:232.2,232.27 1 39
-/github/workspace/build-out/src/openartifact/pkg/cran/path.go:233.3,234.1 4 562
-/github/workspace/build-out/src/openartifact/pkg/cran/path.go:235.3,237.1 4 562
-/github/workspace/build-out/src/openartifact/pkg/cran/path.go:238.3,238.10 4 562
+/github/workspace/build-out/src/openartifact/pkg/cran/path.go:233.3,234.1 4 560
+/github/workspace/build-out/src/openartifact/pkg/cran/path.go:235.3,237.1 4 560
+/github/workspace/build-out/src/openartifact/pkg/cran/path.go:238.3,238.10 4 560
 /github/workspace/build-out/src/openartifact/pkg/cran/path.go:240.4,240.16 1 1
 /github/workspace/build-out/src/openartifact/pkg/cran/path.go:242.4,242.16 1 2
 /github/workspace/build-out/src/openartifact/pkg/cran/path.go:244.4,244.16 1 8
