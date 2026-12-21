@@ -1,7 +1,0 @@
-€Metadat    optionnumpy >=1.23.5 >=2.>=2.5)
-Requires-Dist: urllib+ (<4,>=1hpyp1)
-Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
-Requires-Dist: colorama ; sys_platform == "win32" and py; extra == thon_vezlib/info/paths.jsondes-Extra: socks
-
-Requests is
-Versio    options = n: 0
