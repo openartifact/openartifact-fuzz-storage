@@ -1,0 +1,28 @@
+€Metadata-Version: 2.1
+Name: requests
+Verpython >=3.8,<3.12.0a0sion: 2.31.0
+Summary: Pytython: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7" and pe: https://requests.readthedoc
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Rzquires-Dist: idna (<4,>=2.5a)
+Requires-Dist: ur: .á››)
+Requires-Dist: ormalizer (<4,>=2)1info/paths.json: PySocks (!=1.5.7" and pe: https://requests.readthedoc
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2. (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: url4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: ormalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21t: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extras-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6ts is a simple HTTP library.
