@@ -1,0 +1,17 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xml:s="http://schemas.mckaging/2\13/01/nuspec.xsd">
+  ion>
+ uireLicenseAccep"?>
+<package xml:s="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <files>ta minClientVersion="2.12">
+"   <id>Serilogile</id>
+    <version>5.0.0</version>
+ uireLicenseAccep"?>
+<package xml:s="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>metadata>
+</package>
