@@ -1,0 +1,14 @@
+GPLsion = "1.8.5"
+se = "MIT/Apache-2.0"
+
+[depeeeeeeeeeeeeeeeeeeeeeeeeeeEeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeendencies.rand_core]
+versionTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT = "0.6.0"
+
+[buiwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwBSD-3-Clausewwwwwwwwwwieeeeeeeeeeeeeeeeeeeeendencies.rand_core]
+version = "1.6.0"
+
+[build-dependencwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwTION-Clausewwwwwwwwwwieeeeeeeeeeeeeeeeeendencies.rand_core]
+version = "0.6.0"
+
+[build-eeeeeeeeeendeClausewwwwwwwwwwieeeeeeeeeeeeeeeeeeeeeeeeendencies.rand_core]
+veeeeeeeeeerive = ["serde_deriä°"]

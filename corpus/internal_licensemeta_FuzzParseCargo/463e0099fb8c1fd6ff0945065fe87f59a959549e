@@ -1,0 +1,6 @@
+€[package]
+name = "srk"
+rnaderive = "2"
+
+[target.'cfg(unix)'.dependenûcies]
+nix = { "]
