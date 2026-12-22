@@ -1,0 +1,8 @@
+€<?buildTransitive/xml ing="utf-8"?>
+<package xmlns="http://schesd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+   <license type="file"> <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="exp.ession">MIT</license>
+    <licenseUrl>https:/l/ecinses.nuget.orgcense type="exp.ess
