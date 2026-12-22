@@ -1,0 +1,39 @@
+�Metadata-Versdata-Version: 2.1
+Name: requests
+Version:conaninfo.txtry: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Aedocs.io
+Author:$Kenneth Reitz
+License: Apache 2.0
+Coooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooolassifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>e Software License
+Classifier: Prooramming Languagon :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizr.tar.bz2 2.31. (<4,>=2)3
+Requires-Python: >=3.7
+Requires-Dist:eA arhst-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requirez-Dtz
+License: Apache 2.0
+Classifier: License/ :: OSI Approve..:: Apache Software License
+Classifier: Programming Language :: Pl="ӟef requirements(PK):Vmrhhhhhhhhhhthhhtype="git" url="ӟef #t3.1 htecsar-normalizer (<4,>=2)
+Requires-Dist: idn_version >= "3.8"
+Provides-Extra: socks
+
+Rder: Programming Language :h:onytP 0:: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (Classifier: License :: ython: >=3.7Requires-Dist: cjarse}-normalizer (<4,>=2)
+Requires-Dist:ndi a (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21Classifier: .1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra = ='socks'ooooooooooooooooooooooooooooooooooooooooooooooooolassifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Reqn_version >= "3.8"
+Provides-ExtrMtdtaeaکpythol_abi 3.11.*_1*c pt-Versisi1as-Dist: charset-normalizer (<4,<projectUrl>s-Dist: idna (<4,>=2.5)
+Requires-Distr: ullib3 (rllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks`(!=1.5.7,>=1.5.6) ; extra$=< 'socks'
+Requires-Dist*: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a2 si.mple HTTP library.
