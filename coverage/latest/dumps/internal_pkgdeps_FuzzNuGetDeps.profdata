@@ -668,10 +668,10 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:357.3,357.40 1 0
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:360.2,360.16 1 0
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:379.65,379.91 1 0
-/github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:383.2,384.9 2 764
+/github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:383.2,384.9 2 765
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:385.3,386.1 1 0
-/github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:388.2,389.103 2 764
-/github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:390.3,391.1 1 681
+/github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:388.2,389.103 2 765
+/github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:390.3,391.1 1 682
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:393.2,394.1 2 83
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:395.2,395.34 2 83
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:396.3,398.1 3 218
@@ -684,7 +684,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:413.2,413.29 1 83
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:414.3,415.1 1 59
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:417.2,417.31 1 83
-/github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:418.3,418.28 1 133
+/github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:418.3,418.28 1 132
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:419.4,420.1 1 159
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/jvm_nuget.go:423.2,423.17 1 83
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/os_conan.go:17.2,18.20 2 0
@@ -807,9 +807,9 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:163.3,164.1 1 0
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:166.2,167.1 2 0
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:168.2,168.17 2 0
-/github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:173.2,173.26 1 764
-/github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:174.3,174.23 1 764
-/github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:175.4,176.1 1 764
+/github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:173.2,173.26 1 765
+/github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:174.3,174.23 1 765
+/github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:175.4,176.1 1 765
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:179.2,179.18 1 0
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:185.2,187.1 3 83
 /github/workspace/build-out/src/openartifact/internal/pkgdeps/pkgdeps.go:188.2,188.23 3 83
