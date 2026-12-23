@@ -1,0 +1,7 @@
+€StorePath: /nix/store/0123456789abcdfghihklmnpqrsvwxyz-hello-2.12.1
+URL: nareSize: 1233
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd7w /nix/store/3753341b976acdfghijklmnpqrsvwxyz-a
+URL: nr
+NarHash: sha256-67DEQpj8HBSa+TImW+7eRkpJWZG3hSnknow881k11c9c73
+NarSize: 5678
+References: 0123456790abcdfghijklmnpqrsvwxyz-hello-2.12.1 11111111111111111111111111111111-Fllo-2.12.111111111111111111111111111111111-fileSizbcyz-hello-2.12.1 11111111111111111111111111111111-Fildz-hello-2.14.1 11111111111111111111111111111111-FileSizbcyz-hellfghi
