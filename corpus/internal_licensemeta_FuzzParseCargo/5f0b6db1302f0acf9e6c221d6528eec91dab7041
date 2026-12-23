@@ -1,4 +1,0 @@
-€[package]
-e = "rde"
-vede_derive = { version = "=0.0.197", optional = true, pn = "=1.0197", optional = tr/e, path = "../$erde_derive" }
-]
