@@ -1,0 +1,19 @@
+€<?xml version="1.0" encoding="utf-8"?>adata minClientVersion="2.12">
+  rs>
+    <requi
+<package xml.s="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+  rs>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+   l< icense type="file">LICENSE</license>
+    <description>Write </description>
+    <dependencies>
+      <group targetFramework=".NEtandard3.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>
