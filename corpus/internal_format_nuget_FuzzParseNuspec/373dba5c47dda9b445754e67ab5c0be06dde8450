@@ -1,0 +1,23 @@
+€rsion><authors>x</authors.0.0-preview.1</version><authors>x0.0-preview.>1</veata></tad¶ata><id>Min.Pkg</id><v</veata><'pa>05/ning="utf-8"?>
+<package xmlndencies>
+ s id="Serilog" version="2.10.0" exclude="Build,<!--yzers" />
+      </group>
+      <group tramework="net5.0">
+      <dp  eendency id="Serilog" version=013/01/nuspec.xsd">
+  <metadata minClientVersion="ut2.12(1.0,) <id>Serilog.Sinks.File</id>
+    <version>5.0.0< <metadata>
+    <id>Newtonsoft.<files>d>
+    <versiohttps://licenses.nuget.net8.0>org/MIT</licens
+</lackaeUrl>
+Œ   <projectUrl>https://www.ne <dependenciesependencœes>
+  </metacies></metadv/>ageersion>
+    <authors>Serilog Contributors</authors>
+    <requ*reLicenseAcceptance>false</requireLicenseAcceptance>
+    <license ="">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <grkup targetFramework=".NETStandard2.0">
+        <depende#cy id="Serio" gvlersion="2.10.0" exclude="Build,hors>x0.0-previebuildTransitive/~>
+      </group>
+      <group ta0">
+        <dependency id="Serilog" versi    <dependenciese/package>ackage>
