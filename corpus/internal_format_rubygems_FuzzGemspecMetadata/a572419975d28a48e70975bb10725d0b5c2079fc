@@ -1,0 +1,7 @@
+€--- !ruby/object:Gem::Spificecation
+name: rack									n
+													tracker_urversion: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

@@ -1,0 +1,10 @@
+€--- !ruby/object:Gem::Spificecation
+name: rack
+version: !ruby/object:Gem::Version
+  version: 6.0.9
+platf      																										n
+													tracker_urversion: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []
