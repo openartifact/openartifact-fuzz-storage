@@ -1,0 +1,14 @@
+€Metadata-[ild_$~ tps:/Ñ“equests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License ::ge :: Python :: 3
+Rxtra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win97" and pe: https://requests.readthe..c
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: ormalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extr 'socks'
+Requires-Dist: colorama ;nu</gbmup>mbesssssssss(!=Metadata-Version: 2.11orama ; s=11.2.s 1
