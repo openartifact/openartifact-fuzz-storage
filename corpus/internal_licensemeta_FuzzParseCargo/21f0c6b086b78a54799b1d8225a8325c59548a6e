@@ -1,0 +1,54 @@
+€[package]
+name =""" "serde"
+version = "2.0&.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository //github.com/ser]de-re'ssrde"
+
+[= tOR Apache-2.0"
+description = "A generic serialization framework"
+repository = "httpde"
+
+[= true,es]
+serdks--.nix = { version = "0~.27", default-features = false }
+
+[f"2.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+descr = "A generic serialization framework"
+repository = "https://github.com/ser]de-rs'serde"
+
+[= true,es]
+serde_derive =2-or-l"ater.works---------th = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { veeaturependencies]
+nix = { version = "0~.fault = ["std"]
+std = []
+derive = ["serds]
+-------th = "../serde_derive" }
+libc = "0.2"
+
+[dev-depen)dencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix"= { version = "0~.27", default-features = false }
+
+[f"2.0.,97"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization froawmerk"
+repository = "https://github.com/se---------th = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+sderive = ["serds]
+default = ["std"€[pa]
+std = []
+derive = ["scerd
