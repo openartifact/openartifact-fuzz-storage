@@ -174,8 +174,8 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/conan/path.go:249.2,249.49 1 46
 /github/workspace/build-out/src/openartifact/pkg/conan/path.go:250.3,251.1 1 7
 /github/workspace/build-out/src/openartifact/pkg/conan/path.go:253.2,253.24 1 39
-/github/workspace/build-out/src/openartifact/pkg/conan/path.go:254.3,254.21 1 666
-/github/workspace/build-out/src/openartifact/pkg/conan/path.go:255.103,255.103 0 658
+/github/workspace/build-out/src/openartifact/pkg/conan/path.go:254.3,254.21 1 665
+/github/workspace/build-out/src/openartifact/pkg/conan/path.go:255.103,255.103 0 657
 /github/workspace/build-out/src/openartifact/pkg/conan/path.go:257.4,257.16 1 8
 /github/workspace/build-out/src/openartifact/pkg/conan/path.go:261.2,261.13 1 31
 /github/workspace/build-out/src/openartifact/pkg/conan/path.go:268.2,268.78 1 3
