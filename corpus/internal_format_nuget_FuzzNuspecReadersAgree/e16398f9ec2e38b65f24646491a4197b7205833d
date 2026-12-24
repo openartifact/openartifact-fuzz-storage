@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http:/crosoft.com/pn>
+    <authors>Serilo<dependency id="g Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Ser=ilog events to files in text and JSON formats.</description>
+    <dependencttttttttttttttttttttttttttttttttttt1ttttttttt(,1.0]ttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttties>
+     nugetup targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </groupadata>
+</package>
