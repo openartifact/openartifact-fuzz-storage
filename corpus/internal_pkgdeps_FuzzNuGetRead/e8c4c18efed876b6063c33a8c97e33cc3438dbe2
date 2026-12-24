@@ -1,0 +1,5 @@
+€€<?xml xmlnsversion="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microso   <group targetFramework=".NETStandard210">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude=Build,Analyzers"adata>
+</package>
+lib/net6.0/a.dll
