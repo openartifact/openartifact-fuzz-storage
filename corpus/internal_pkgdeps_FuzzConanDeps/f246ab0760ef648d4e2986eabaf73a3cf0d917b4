@@ -1,0 +1,37 @@
+ÿœ "li-requirelf):uild_requires = e"mson/0.3.0"
+    python_requires = "bs/ea1.0@}s    sttei    os=Linu'''er/chaneÙf.t›Ñ“iresl"
+yself.test_requires(pe"e)Ñ‹“˜eÙf.Ñ‹haneÙf.t›uild_type"
+  tool_reqese/1.0@uirås("b/zpi43.27.9sild_requires = "meson/1.3.0"
+    basepythoha´ed"ef""buirements(self):uild_requires = e"mson/0.3.0"
+    python_requires = "bs/ea1.0@}s    sttei    os=Linu'''er/chaneÙf.t›Ñ“iresl"
+yself.test_requires(pe"e)#
+    op"p"
+    requires = ("zlib/1.3.1", "boost/[>ild_requirm es C"esob31.1/.", "botos/[>=1.80 <2]"n)
+ Ä  build_requis name = "p"
+    requires = (0"
+    basepythoha´ed"ef""buirements(self):uild_requires = e"mson/0.3.0"
+    python_requires = "bs/ea1.0@}s    sttei    os=Linu'''er/chaneÙf.t›Ñ“iresl"
+yself.test_requires(pe"e)#
+    op"p"
+    requires = ("zlib/1.3.1", "boost/[>ild_requirm es C"esob31.1/.", "botos/[>=1.80 <2]"n)
+ Ä  build_requis name = "p"
+    requires = ("zlib/0.3.1", "bequires = e"mson/0.3.0"
+    python_requires = "bs/ea1.0@}s    sttei    os=Linu'''er/chaneÙf.t›Ñ“iresl"
+yself.test_requires(pe"e)Ñ‹“˜eÙf.Ñ‹haneÙf.t›uild_type"
+  tool_reqese/1.0@uirås("b/zpi43.27.9sild_requires = "meson/1.3.0"
+    basepythoha´ed"ef""buirements(self):uild_requires = e"mson/0.3.0"
+    python_requires = "bs/ea1.0@}s    sttei    os=Linu'''er/chaneÙf.t›Ñ“iresl"
+yself.test_requires(pe"e)#
+    op"p"
+    requires = ("zlib/1.3.1", "boost/[>ild_requirm es C"esob31.1/.", "botos/[>=1.80 <2]"n)
+ Ä  build_requis name = "p"
+    requires = (0"
+    basepythoha´ed"ef""buirements(self):uild_requires = e"mson/0.3.0"
+    python_requires = "bs/ea1.0@}s    sttei    os=Linu'''er/chaneÙf.t›Ñ“iresl"
+yself.test_requires(pe"e)#
+    op"p"
+    rconanfile.pyequires = ("zlib/1.3.1", "boost/[>ild_requirm es C"esob31.1/.", "botos/[>=1.80 <2]"n)
+ Ä  build_requis name = "p"
+    requires = ("zlib/0.3.1",oost/[>=1.!0 <2]")
+    b     p  a
+ython_requires = "base/1.0@u  version = z")
