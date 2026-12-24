@@ -1,0 +1,10 @@
+€--- !ru?by/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version:re:
+bindir: bin
+cert_chain: [Y]
+date: -0o4-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem:EAD.combserver interface.
+test_files: []
