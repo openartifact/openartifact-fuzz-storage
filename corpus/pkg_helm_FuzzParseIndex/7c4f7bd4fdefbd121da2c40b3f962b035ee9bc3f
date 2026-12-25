@@ -1,0 +1,17 @@
+€apiVersion: v1"2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+ 
+    urls:
+    - gz
+    - ://re01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+ 
+    urls:
+    - gz
+    - ://registry.example/gone:1.0.0
