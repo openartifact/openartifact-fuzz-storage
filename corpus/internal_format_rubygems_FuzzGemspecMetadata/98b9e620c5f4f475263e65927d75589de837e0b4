@@ -1,0 +1,5 @@
+€--- !ruby/object:Gem::Specification
+name: rackruby
+authornts:
+  ? - - ">="
+      - !ruby/object:Gem

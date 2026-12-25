@@ -1,0 +1,5 @@
+€--- !ruby/object:Gem::Spificecation
+name: rack									n
+													tracker_urversiorsion: 4
+summary: A modular Ruby webserver interface.
+test_files: []
