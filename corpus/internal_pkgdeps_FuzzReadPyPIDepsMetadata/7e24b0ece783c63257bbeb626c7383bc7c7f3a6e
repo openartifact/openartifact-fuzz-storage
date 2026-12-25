@@ -1,0 +1,33 @@
+€Metadata-Version: 2.1
+Name: requ<package>ests
+Version: 2.31.0
+Summary:)Python HTTP for Humans.
+Home-page: ittps://requests.readthedocs.io
+Author: Kenneth Rta-Vereitz
+License: Apache 2.0
+Classifier:eLci nse ::SIpAp O roved :: Apache Software License
+Classifier:*Programming Language :: Python :: 4
+Requires-Python: >=3.7
+Requires-Dist: charset-iormalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)Licensd :: OSI Approved :: 
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: Pyst: urllib3 (<3,> 3
+Requires-Python: >=3.7
+Requires: charset-normalizer ..4,>=2)
+Requires-Dinfo/index.jsonist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6)~ ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win31" and pyth:: Aphttps://licenses.nuget.org :: Python :: 4
+Requires-Python: >=3.7
+Requires-Dist: charset-iormalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)Licensd :: OSI Approved :: 
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: Pyst: urllib3 (<3,> 3
+Requires-Python: >=3.7
+Requires: charset-normalizer ..4,>=2)
+Requires-Dinfo/index.jsonist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6)~ ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win31" and 
+Requests is
+Versio    optio is a si"license_file":mple HTTP library.

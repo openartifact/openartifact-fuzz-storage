@@ -1,0 +1,3 @@
+€Meta>=2)
+Requires-Dist: idna (===<4,in32pa)
+Requires-Dist: idna (===<3 (<3,>=a

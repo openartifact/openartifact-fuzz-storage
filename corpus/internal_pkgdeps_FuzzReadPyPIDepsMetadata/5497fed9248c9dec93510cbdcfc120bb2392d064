@@ -1,0 +1,83 @@
+�Metadata-Version: 2.1
+Name: requests
+Verpython >=3.8,<3.12.uires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (===<4,>=2.5)
+Requires-Dist: urllib3 atform == "win32" and python_version >urllib3 (<3,>=1.2Dist: colorama ; sys_platform == "win32" and python_vst: idna (< (===<4,>=2.5)
+Requirython: >=3.7
+Requires-Dist: charset-normalizer ..4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win31" and py: OSI Approved :: Apa2.e: 1
+Name: a
+Veruires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist:self.requires(s_platform == "win32" and python_ve    python_requires = rsion >= "3.8"
+Provides-Extra: socks
+
+Requests Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7Լ=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_pl"license_file":2" and python_version >= "3.8"
+Provides-Extra: socks
+
+Reer: Programming Language :: Python0:: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: Summary: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dissys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Reques</group>ts Softwa</package>
+Classifiage: https://requests.readthedocs.io
+Author: Kenneth Reitz
+Licens#e: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7Requires-Dist: charse}-normalizer (<4,>=2)
+Requires-es-Dislatform == "win32"  Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer ..4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win31" and py: OSI Approved :: Apa2.e: 1
+Name: a
+Veruires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist:self.requires(s_platform == "win32" and python_ve    python_requires = rsion >= "3.8"
+Provides-Extra: socks
+
+Requests Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7Լ=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_pl"license_file":2" and python_version >= "3.8"
+Provides-Extra: socks
+
+Reer: Programming Language :: Python0:: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: Summary: >=3.7
+Requires-Dist: charset-normand python_v-t: idna (<3,>=2.5)
+Requires-Dist: urluib3 (<3,>=1.21.1)
+Requires-Di..: PySocks (!=1.5.7,>library.
