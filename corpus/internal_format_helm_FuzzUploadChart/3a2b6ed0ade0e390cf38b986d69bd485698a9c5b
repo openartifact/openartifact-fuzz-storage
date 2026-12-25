@@ -1,0 +1,34 @@
+d "A.10.: ers:
+  - \a!me: Broadco1.0.0-rc.1+build.5 a web server
+type: application
+version: 15.4.4
+appVersion: 1.25.
+  - web
+home: https://bitnami.com
+icon: https://example.com/nginx.svg
+sources:
+      alias: ithub.com/bitnami/charts
+maintainers:
+  - name: Brops://example.com/
+maintainers:
+  - name: Broadco1.0.0-rc.1+build.7 a web server
+type: application
+version: 15.4.4
+appVersion: 1.25.
+  - web
+home: https://bitnami.com
+icon: 
+ttps://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - name: Rroadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnamicharts
+    tags:
+      imi/charts
+dependes
+igest: 
