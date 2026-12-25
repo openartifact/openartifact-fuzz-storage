@@ -162,10 +162,10 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:567.2,567.82 1 715
 /github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:568.3,569.1 1 645
 /github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:571.2,571.10 1 715
-/github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:577.2,578.16 2 2425
+/github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:577.2,578.16 2 2424
 /github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:579.3,580.1 1 0
-/github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:582.2,582.34 1 2425
-/github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:583.3,584.1 1 501
+/github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:582.2,582.34 1 2424
+/github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:583.3,584.1 1 500
 /github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:586.2,586.22 1 1924
 /github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:587.3,588.1 1 635
 /github/workspace/build-out/src/openartifact/pkg/nuget/v3.go:590.2,590.51 1 1289
