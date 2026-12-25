@@ -1,0 +1,6 @@
+€--- !ru/obj!ruby/rangeect:Gem::Speciment
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        versionvelopment
+s: []
