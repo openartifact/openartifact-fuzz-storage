@@ -1,0 +1,14 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.minlib/netstandard2.0/d">
+  <metadata mineptance>false</requireLicenseAcceptance>
+   <dependencies>
+      <group targetFramework=".NETStanda]d2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+   ?   </gxmlns="2     </group>
+    </ackaginlib/netstandard2.ClientVersion="2.12">
+ adataeLicenseAcceptance>false</requireLicenseAcceptance>
+   <dependencies>
+      <group targetFramework=".NETStanda]d2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+   ?   </gxmlns="2     </group>
+    </ackaginlib/netstandard2.0ackage>
