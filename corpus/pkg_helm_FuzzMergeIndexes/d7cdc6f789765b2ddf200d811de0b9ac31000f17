@@ -1,0 +1,3 @@
+pientries:
+  a:
+  - {name: a, veiosrn:2.0.0, urls - {name :b, version: 1.0.0, urls: [b-1.0.0.tgz]}
