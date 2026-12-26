@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/l version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+1 <metadata minClientVen>
+   !<authors>Serilotype="file">LICENSE</license>
+    <descri[ption>Write Serilog  version="[2.10.0, 3.0.0)" />
+       </dependencies>
+  </]etadat</<projectUrl>package>
