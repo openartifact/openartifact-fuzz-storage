@@ -1,0 +1,8 @@
+€[package]
+n0-or-ertBBdrgeGPl-30.2"
+
+[dev-depeCargo.locknd1ncies]
+serde_derive = "2"
+
+[target.'cfg(unix)'.dependencies]
+nix = { "]
