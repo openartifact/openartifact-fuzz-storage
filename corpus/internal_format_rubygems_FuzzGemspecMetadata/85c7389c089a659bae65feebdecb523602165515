@@ -1,0 +1,7 @@
+€--- !ruby/object:Gem::Sfication
+name: nokogiri
+version: !ruby/object:Gem::Ver
+    requirements:
+    - -\\\\ "~>"
+      - !rubyect:Gem::VersioN
+           - !rubyfalse
