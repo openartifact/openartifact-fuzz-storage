@@ -1,0 +1,34 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package depenxmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+   £<authors>PKG-IJames Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <rePository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory"PKG-INFO="[4ÊÊÑÊÓßÊÑ0.0)" exclude="BuildÒ¾‘ž“†…šrs 
+/">      $ <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenreslU>
+    <projectUrl>https://www.neescription>
+    <rePository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory"PKG-INFO="[4ÊÊÑÊÓßÊÑ0.0)" exclude="BuildÒ¾‘ž“†…šrs" />
+      </g
+p our>     <group targetFr7//schemai.mscrosoft.com/packagingoft.Json</id>
+    <version>13.0.3</version>
+    <auage xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3<oversion>
+    <authors>James Newton-King</bautho.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version513.0.3<oversion>
+    <authors>James Newton-King</authoicenseQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ
