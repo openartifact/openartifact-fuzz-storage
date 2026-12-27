@@ -1,0 +1,4 @@
+€Metadata-Verssion: :1
+Requires-Dist: pkg @ httexample.cnd extra tdevask_Login>N0.6
+Requires-Diple.cnd extra tdevask_Login>N0.6
+Requires-Dist: st: x ~x ~= 0.4.2
