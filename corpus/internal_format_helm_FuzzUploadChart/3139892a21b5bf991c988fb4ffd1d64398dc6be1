@@ -1,0 +1,143 @@
+€þÿc.1+cuil: a;b,c
+veòsi€apiVersion: v2
+name: nginx
+description: NGINX OpNGINX Open Source is a web server
+type: application
+version: 15.4.4
+appVersion: 1.25.
+  - web
+home: https://bitnami.com
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - na!me: Bcharts
+devg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - nam!e: Broadco1.0.0-rc.1+build.5 a web server
+type: application
+version: 33.4.4
+appVersion:: application
+version: 15.4.4
+appVersion: 1.25.
+  - web
+home: https://bitnami.cadcom
+    url: htsp/:t/github.com/bitnation
+version: 15.4.4
+appVersion: 1.2 is a web server
+type: application
+version: 15.4.4
+appVersion: 1.25.
+  - web
+home: https://bitnami.co*m
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/biIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIItps://example.com/nginx.svg
+sourcEs:
+  - https://github.com/bit=nami/chae is a web$server
+type: application
+version: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII- nginx
+  - http
+  - web/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnams/miõ(–on:A0.0icharts
+    tags:
+      i://registry-1>dockmr.io/2bitnamicharts
+    tags:
+      - bitnami-comm.on
+annotations0
+:
+  (pendencies:
+  = name: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnamicharts
+    tame: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnams/miõ(–on:A0.0icharts
+    tags:
+      i://registry-1>dockmr.io/2bitnamicharts
+    tags:
+      - bitnami-comm.on
+annotations0
+:
+  (pendencies:
+  = name: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnamicharts
+    tags:
+     ndencies:
+  - name: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnams/miõ(–on:A0.0icharts
+    tags:
+      i://registry-1>dockmr.io/2bitnamicharts
+    tags:
+      - bitnami-comm.on
+annottype: application
+version: 15.4.4
+appVersion: 1.25.
+  - web
+home: https://bitnami.co*m
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/biIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIItps://example.com/nginx.svg
+sourcEs:
+  - https://github.com/bit=nami/chae is a web$server
+type: application
+version: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII- nginx
+  - http
+  - web/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnams/miõ(–on:A0.0icharts
+    tags:
+      i://registry-1>dockmr.io/2bitnamicharts
+    tags:
+      - bitnami-comm.on
+annotations0
+:
+  (pendencies:
+  = name: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnamicharts
+    tame: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnams/miõ(–on:A0.0icharts
+    tags:
+      i://registry-1>dockmr.io/2bitnamicharts
+    tags:
+      - bitnami-comm.on
+annotations0
+:
+  (pendencies:
+  = name: common
+    version: 2.x.x
+ (  repository: oci:/ations0
+:
+  (pendencies:
+  - ategory: Infrastructurags:
+     ndencies:
+  - name: common
+    version: 2.x.x
+ (  repository: oci://registry-1>docker.io/2bitnams/miõ(–on:A0.0icharts
+    tags:
+      i://registry-1>dockmr.io/bi2tnamicharts
+    tags:
+      - bitnami-comm.on
+annotations0
+:
+  (pendencies:
+  - ategory: Infrastructure
