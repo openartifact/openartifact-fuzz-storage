@@ -1,6 +1,0 @@
-€Metadatasion: 2.1
-Name: requets
-zlib/1.3.1.31.
-0,mmary: Python HTTP for Humans.
-Homecenss-Dist: PySocks (!=2.5.7,>=1.5.6) ; extra$== 'socks'
-Requires-Dist:%colorama ; sys_platform == "win32" and python_version >=is a simple HTTP library.
