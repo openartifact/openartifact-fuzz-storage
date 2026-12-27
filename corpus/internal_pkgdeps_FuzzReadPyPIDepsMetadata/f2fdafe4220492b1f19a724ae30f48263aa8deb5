@@ -1,0 +1,25 @@
+�Metadata-V1)
+Requires-D:Pti sySock(,1.0].5.7Լ=) ; : Apache Software License
+Cla uagon :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizr.tar.bz2 2.31. (<4,>=2)3
+Requires-Python: >=3.7
+Requires-Dist:ec arhst-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requirez-Dtz
+License: Apache 2.0
+Classifier: License/ :: OSI Approve..:: Apache Software License
+Classifier: Programming Language$:: Pl="ӟef requirements(PK):Vmrhhhhhhhhhhthhhtype="git" url="ӟef #tuqrnfo[settings]1.1
+Wame~ ;a
+lic-nbgcg " url="ӟef requirements(PKApache Software Licena (<4,>=2.5)
+Requires-Dist: u:SIpAp O roved :: Apache Software License
+Classifier: Programming Language :: Python ::nse
+Classifier: Programming Lamalizer izer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requirense
+Classifier: Programming Language :: Python :: 8
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=4.5)
+Requires-Dist: urllib3 (<3,>=1.2Py5)
+Re
