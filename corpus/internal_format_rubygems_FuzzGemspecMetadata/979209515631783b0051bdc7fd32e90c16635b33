@@ -1,0 +1,4 @@
+€--- !ruby/object:Gem::Spificecation
+name: rack									n
+	y: A modular Ruby webserver interface.
+test_files: []

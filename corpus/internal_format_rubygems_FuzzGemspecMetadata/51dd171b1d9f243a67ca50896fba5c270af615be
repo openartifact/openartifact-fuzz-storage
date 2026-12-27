@@ -1,0 +1,33 @@
+€--- !!nullobjhen
+autorequire:
+bindir: bin
+cert_chain: []
+
+d: rairchen
+autorequire:
+bindir: bin
+cert_chain: []
+cert: 2025-02-31 00:00:00
+rdoc_options: []
+require_htpas:bindir: bin
+cert_chain: []
+
+d: rairchen
+autorequire:
+bibindir: bin
+cert_chain: []
+
+d: rairchen
+autorequire:
+bindir: bin
+cert_chain: []
+cert: 2025-02-31 00:00:00
+rdoc_options: []
+require_htpas:bindir: bin
+cert_chain: []
+
+d: rairchen
+autorequire:
+bindir: bin
+cert
+- !ru[].
