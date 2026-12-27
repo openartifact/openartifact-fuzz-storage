@@ -207,7 +207,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:277.3,278.1 1 13722
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:280.2,280.10 1 1734
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:290.2,290.52 1 12400
-/github/workspace/build-out/src/openartifact/internal/license/detector.go:291.3,292.1 1 6022336
+/github/workspace/build-out/src/openartifact/internal/license/detector.go:291.3,292.1 1 6022316
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:299.2,300.1 5 12400
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:301.2,303.1 5 12400
 /github/workspace/build-out/src/openartifact/internal/license/detector.go:304.2,305.1 5 12400
@@ -244,12 +244,12 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/license/spdx.go:37.3,37.20 1 672974
 /github/workspace/build-out/src/openartifact/internal/license/spdx.go:38.4,40.1 2 632056
 /github/workspace/build-out/src/openartifact/internal/license/spdx.go:43.2,43.25 1 4384
-/github/workspace/build-out/src/openartifact/internal/license/spdx.go:44.3,44.12 1 5050861
+/github/workspace/build-out/src/openartifact/internal/license/spdx.go:44.3,44.12 1 5050845
 /github/workspace/build-out/src/openartifact/internal/license/spdx.go:46.4,47.38 2 521492
-/github/workspace/build-out/src/openartifact/internal/license/spdx.go:49.4,49.26 1 4529369
+/github/workspace/build-out/src/openartifact/internal/license/spdx.go:49.4,49.26 1 4529353
 /github/workspace/build-out/src/openartifact/internal/license/spdx.go:50.5,51.1 2 147098
 /github/workspace/build-out/src/openartifact/internal/license/spdx.go:52.5,52.13 2 147098
-/github/workspace/build-out/src/openartifact/internal/license/spdx.go:55.4,55.20 1 4382271
+/github/workspace/build-out/src/openartifact/internal/license/spdx.go:55.4,55.20 1 4382255
 /github/workspace/build-out/src/openartifact/internal/license/spdx.go:59.2,60.1 2 4384
 /github/workspace/build-out/src/openartifact/internal/license/spdx.go:61.2,61.15 2 4384
 /github/workspace/build-out/src/openartifact/internal/license/spdx.go:76.2,76.22 1 268
