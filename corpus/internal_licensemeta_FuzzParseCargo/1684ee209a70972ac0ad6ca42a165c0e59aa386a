@@ -1,0 +1,16 @@
+€[package]
+name = ".0.197", o= "../serde_derive" }
+
+[dev-depe= "=1.0.197", o= "../serde_derive" }
+
+[dev-depenTdencies]
+serde_derive = "1"
+
+[target.'cfg(unixå'.dependencies]
+nix = { version = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_dstd"]
+std = [rive = ["serde_derive"]
