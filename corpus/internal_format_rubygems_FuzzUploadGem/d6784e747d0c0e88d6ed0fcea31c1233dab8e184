@@ -1,0 +1,17 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Versiof
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+da]te: 0b2024-01-31 00:00:00.000000000 Z
+dependencies:
+- :Gem::Version
+ lib/rack.rb
+homepage: http
+  - : 4
+summarrequirement: !ruby/object:Gems: []
