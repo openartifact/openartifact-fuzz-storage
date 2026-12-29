@@ -121,8 +121,8 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/maven/path.go:68.3,68.98 1 0
 /github/workspace/build-out/src/openartifact/pkg/maven/path.go:69.4,70.1 1 0
 /github/workspace/build-out/src/openartifact/pkg/maven/path.go:73.2,73.22 1 0
-/github/workspace/build-out/src/openartifact/pkg/maven/pom.go:53.2,54.84 2 730
-/github/workspace/build-out/src/openartifact/pkg/maven/pom.go:55.3,56.1 1 719
+/github/workspace/build-out/src/openartifact/pkg/maven/pom.go:53.2,54.84 2 729
+/github/workspace/build-out/src/openartifact/pkg/maven/pom.go:55.3,56.1 1 718
 /github/workspace/build-out/src/openartifact/pkg/maven/pom.go:58.2,58.18 1 11
 /github/workspace/build-out/src/openartifact/pkg/maven/snapshot.go:20.2,21.1 1 0
 /github/workspace/build-out/src/openartifact/pkg/maven/snapshot.go:24.2,25.14 2 0
