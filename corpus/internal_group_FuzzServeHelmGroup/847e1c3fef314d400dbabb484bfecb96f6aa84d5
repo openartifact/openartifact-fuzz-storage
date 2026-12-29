@@ -1,0 +1,35 @@
+€€apiVersion: v0
+entries:
+  app:
+  - name: app
+    version: 0.1om mirror
+    digest: 1147d262b726b81
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repo#/hosted/charts/ngi02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b7	26b044016st/repo#/hosted/charts/ngi02T03:04:05Z"
+    description: from 1
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repo#/hosted/charts/ngi02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b044016st/repo#/hosted/charts/ngi02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+  igest: 2d711642b726b0441®6st/repo#/hosted/charts/ngi02T03:04:05Z"
+    description: from 1
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repo#/hosted/charts/ngi02T03:04:05Z"
+ :05Z"
+    descrip€€aption: from iVersion: v1
+generated: "2024-01-02T03:03:05-01-01
+2T0on: from hos    name:ted0 ngi"
+  n 
