@@ -1,0 +1,9 @@
+€apiVersion: v2
+generated: "2026-01-01T00valueregistry.example/app:\0.9.0
+  gone:
+  -oci:/:\0.9.0
+  gone:
+  - name:crds/0000Z"
+entries:
+  redis:
+  - annotoc  versio:04:05.000000000o0en..0
