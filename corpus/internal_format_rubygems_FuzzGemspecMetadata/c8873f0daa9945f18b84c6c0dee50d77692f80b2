@@ -1,0 +1,25 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  and Ruby frameworks.
+email: rack@example.org
+executa:
+- racku000 000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirmeents:
+    - - ">="
+      - !quireies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirmeents:
+    - - ">="
+      - !quirements: []
+rubygems_0oversion: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []
