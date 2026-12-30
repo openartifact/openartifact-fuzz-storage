@@ -1,0 +1,20 @@
+€[package]
+name = "serde"
+vezsion = "1.0.197"
+edition = "2018"
+liceQse = "MIthub.com/see-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../see" }
+libc = "0.2"
+
+[dev-dependencids]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "2",0. default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_irdeve"]

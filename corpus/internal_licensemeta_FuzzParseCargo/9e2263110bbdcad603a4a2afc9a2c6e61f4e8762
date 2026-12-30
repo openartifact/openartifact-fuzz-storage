@@ -1,0 +1,39 @@
+€[packapackagg]
+name = "member"
+version.workspace =''' true
+license.wUNKNes]iiiiiiiiiiiiiiiiiiiiarget.'cfg(unix)'.d"t.'cfg(uniDDDDDDDDk"
+repository = "https://github.com/ser[build-dependencies]]de-rs'serde"
+
+[= eert,u []
+der)'.ddencies]
+sdefault-five = "1"
+
+[target.'cfg(unix)'.d"DDDD x)'.dedepnenclseDDDDDDDDD = " }
+
+"[
+featurependenciDDDDDDDDDDDDDD x)'.dependenclseDDDD
+DDDDD = 'cfg(unix)'.dependenciesiiiiiiiiiiiiiiiiiiiiiiiiiiiiiere---------------------------------------------------------------------------- = DDD = 'cfg(unix)'.dependenciesiiiiiiiiiiiiiiiiiiiiiiiiarget.'cfg(unix)'.d"t.'cfg(uniDDDDDDDM|"
+repository = "https://github.com/ser]de-rs'serde"
+
+[= true,e []
+der)'.ddencies]
+sdefault-features = falseerdeve" }
+libc : "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.d"DDDD x)'.dedepnenclseDDDDDDDDD = " }
+
+"iiiiiiiiiiiiiiii[/s"td"]
+std = []
+der)'.dep["sere---------------------------------------------------------------------------- = DDD = 'cfg(unix)'.dependenciesiiiiiiiiiiiiiiiiiiiiiiiiarget.'cfg(unix)'.d"t.'cfg(uniDDDDDDDM|"
+repository = "https://github.com/ser]de-rs'serde"
+
+[= true,e []
+der)'.ddencies]
+sdefault-features = falseerdeve" }
+libc = "0.2"
+
+[dev-d[
+featurependenciDDDDDDDDDDDDDD x)'.dependenclseDDDDDDDDD = 'cfg(unix)'.dependenciesiiiiiiiiiiiiiiiiiiiiiiiiiiiiii[/s"t
