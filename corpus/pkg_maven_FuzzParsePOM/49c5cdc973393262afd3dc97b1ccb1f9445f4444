@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="h/maven-4.0.0.xsd">
+ on>${slf4j.versenses>
+  <properties><java.version>17</java.version></properties>
+  <dependencies>
+    <dependency><groupId>junit</groupersioon>${slf4j.version}</version><Optional>true</opt½˜.ex/dependency>
+  </dependencies>
+</project>
