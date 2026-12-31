@@ -1,0 +1,6 @@
+€€apiVersion: v1ls:type: library
+}
+apiVersion: v1
+entri2s:
+  b:
+  - {nae: b, version: 1.0.0, urls: [b-1.0.0.tgz]}
