@@ -17622,7 +17622,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/passwd/passwd.go:248.3,248.71 1 0
 /github/workspace/build-out/src/openartifact/internal/passwd/passwd.go:250.3,250.71 1 0
 /github/workspace/build-out/src/openartifact/internal/passwd/passwd.go:253.2,253.42 1 0
-/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:32.2,33.1 1 950
+/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:32.2,33.1 1 942
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:38.2,39.1 1 0
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:44.2,44.26 1 0
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:45.3,45.15 1 0
@@ -17631,7 +17631,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:57.2,57.13 1 128
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:58.3,59.1 1 4
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:61.2,61.44 1 124
-/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:62.3,62.17 1 950
+/github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:62.3,62.17 1 942
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:63.4,64.1 1 21
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:67.2,67.13 1 103
 /github/workspace/build-out/src/openartifact/internal/pathseg/pathseg.go:75.2,75.57 1 0
@@ -22676,7 +22676,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1232.2,1233.45 2 79
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1234.3,1235.1 1 25
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1237.2,1237.22 1 54
-/github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1238.3,1238.28 1 2766
+/github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1238.3,1238.28 1 2742
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1239.4,1240.1 1 5
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1243.2,1243.16 1 49
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1248.2,1249.16 2 0

@@ -21156,7 +21156,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:126.2,126.38 1 1163
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:127.3,128.1 1 12
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:130.2,130.22 1 1151
-/github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:131.3,131.123 1 36503
+/github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:131.3,131.123 1 36495
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:132.4,133.1 1 18
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:136.2,136.13 1 1133
 /github/workspace/build-out/src/openartifact/internal/proxy/nuget.go:142.2,143.38 2 568
@@ -35189,7 +35189,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/nuget/version.go:79.3,79.18 1 456
 /github/workspace/build-out/src/openartifact/pkg/nuget/version.go:80.4,81.1 1 18
 /github/workspace/build-out/src/openartifact/pkg/nuget/version.go:83.3,83.27 1 438
-/github/workspace/build-out/src/openartifact/pkg/nuget/version.go:84.4,84.88 1 4817
+/github/workspace/build-out/src/openartifact/pkg/nuget/version.go:84.4,84.88 1 4816
 /github/workspace/build-out/src/openartifact/pkg/nuget/version.go:85.5,86.1 1 44
 /github/workspace/build-out/src/openartifact/pkg/nuget/version.go:90.2,90.13 1 105
 /github/workspace/build-out/src/openartifact/pkg/nuget/version.go:97.2,98.1 7 96

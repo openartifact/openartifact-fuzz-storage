@@ -179,7 +179,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/nix/storepath.go:30.2,30.23 1 56
 /github/workspace/build-out/src/openartifact/pkg/nix/storepath.go:31.3,32.1 1 1
 /github/workspace/build-out/src/openartifact/pkg/nix/storepath.go:34.2,34.24 1 55
-/github/workspace/build-out/src/openartifact/pkg/nix/storepath.go:35.3,35.50 1 1591
+/github/workspace/build-out/src/openartifact/pkg/nix/storepath.go:35.3,35.50 1 1583
 /github/workspace/build-out/src/openartifact/pkg/nix/storepath.go:36.4,37.1 1 7
 /github/workspace/build-out/src/openartifact/pkg/nix/storepath.go:40.2,40.13 1 48
 /github/workspace/build-out/src/openartifact/pkg/nix/storepath.go:46.2,46.9 1 815

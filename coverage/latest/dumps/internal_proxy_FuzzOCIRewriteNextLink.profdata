@@ -21993,10 +21993,10 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:238.2,241.1 4 0
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:242.2,242.33 4 0
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:243.3,244.1 1 0
-/github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:250.2,251.14 2 405
+/github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:250.2,251.14 2 403
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:252.3,253.1 1 129
-/github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:255.2,256.36 2 276
-/github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:257.3,258.1 1 252
+/github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:255.2,256.36 2 274
+/github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:257.3,258.1 1 250
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_list.go:260.2,260.70 1 24
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_quarantine.go:39.2,41.43 3 0
 /github/workspace/build-out/src/openartifact/internal/proxy/oci_quarantine.go:42.3,43.1 1 0

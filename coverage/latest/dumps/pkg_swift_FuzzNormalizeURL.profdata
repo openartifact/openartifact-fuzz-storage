@@ -240,7 +240,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/swift/metadata.go:125.2,126.38 3 384
 /github/workspace/build-out/src/openartifact/pkg/swift/metadata.go:127.3,128.1 1 21
 /github/workspace/build-out/src/openartifact/pkg/swift/metadata.go:131.2,131.47 1 384
-/github/workspace/build-out/src/openartifact/pkg/swift/metadata.go:132.3,133.1 1 21
+/github/workspace/build-out/src/openartifact/pkg/swift/metadata.go:132.3,133.1 1 20
 /github/workspace/build-out/src/openartifact/pkg/swift/metadata.go:135.2,136.1 2 384
 /github/workspace/build-out/src/openartifact/pkg/swift/metadata.go:137.2,137.6 2 384
 /github/workspace/build-out/src/openartifact/pkg/swift/metadata.go:138.3,139.22 2 488

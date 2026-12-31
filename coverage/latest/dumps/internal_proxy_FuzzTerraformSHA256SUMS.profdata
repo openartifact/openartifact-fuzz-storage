@@ -23978,8 +23978,8 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:664.3,665.1 1 23
 /github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:667.2,667.18 1 39
 /github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:673.2,673.17 1 258
-/github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:674.3,675.1 1 246
-/github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:677.2,677.14 1 12
+/github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:674.3,675.1 1 245
+/github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:677.2,677.14 1 13
 /github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:709.2,710.56 2 0
 /github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:711.3,712.1 1 0
 /github/workspace/build-out/src/openartifact/internal/proxy/terraform_parse.go:714.2,715.1 2 0

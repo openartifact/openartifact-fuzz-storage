@@ -14156,12 +14156,12 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/docker/catalog.go:200.3,200.9 1 0
 /github/workspace/build-out/src/openartifact/internal/format/docker/catalog.go:201.4,202.1 1 0
 /github/workspace/build-out/src/openartifact/internal/format/docker/catalog.go:205.2,205.19 1 0
-/github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:28.2,29.18 2 314
+/github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:28.2,29.18 2 315
 /github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:30.3,31.1 1 15
-/github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:33.2,34.21 2 299
+/github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:33.2,34.21 2 300
 /github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:35.3,36.1 1 72
-/github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:38.2,39.16 2 227
-/github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:40.3,41.1 1 124
+/github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:38.2,39.16 2 228
+/github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:40.3,41.1 1 125
 /github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:43.2,44.16 2 103
 /github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:45.3,46.1 1 73
 /github/workspace/build-out/src/openartifact/internal/format/docker/content_range.go:48.2,48.17 1 30

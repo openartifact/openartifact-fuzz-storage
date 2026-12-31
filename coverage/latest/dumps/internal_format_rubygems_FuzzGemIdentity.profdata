@@ -14525,8 +14525,8 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:902.2,902.18 1 47
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:908.2,909.1 2 94
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:910.2,910.42 2 94
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:911.3,911.80 1 3830
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:912.4,912.12 1 3606
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:911.3,911.80 1 3826
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:912.4,912.12 1 3602
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:915.3,916.19 2 224
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:917.4,918.1 1 54
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:920.3,921.17 2 224
@@ -14545,10 +14545,10 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:966.40,966.84 1 49
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:972.2,973.1 1 181
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:978.2,978.65 1 332
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:979.3,980.1 1 59
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:982.2,982.22 1 273
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:983.3,983.28 1 3221
-/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:984.4,985.1 1 6
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:979.3,980.1 1 61
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:982.2,982.22 1 271
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:983.3,983.28 1 3151
+/github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:984.4,985.1 1 4
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:988.2,988.13 1 267
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:995.2,995.23 1 0
 /github/workspace/build-out/src/openartifact/internal/format/rubygems/http.go:997.3,997.60 1 0

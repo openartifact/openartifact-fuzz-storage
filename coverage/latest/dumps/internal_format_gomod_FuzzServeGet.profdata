@@ -14132,9 +14132,9 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:127.3,128.1 1 0
 /github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:130.2,130.21 1 4
 /github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:143.2,143.60 1 429
-/github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:144.3,145.1 1 68
-/github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:147.2,148.1 2 361
-/github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:149.2,149.81 2 361
+/github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:144.3,145.1 1 67
+/github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:147.2,148.1 2 362
+/github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:149.2,149.81 2 362
 /github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:155.2,156.17 2 67
 /github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:157.3,158.1 1 0
 /github/workspace/build-out/src/openartifact/internal/format/gomod/http.go:160.2,161.1 2 67
