@@ -1,0 +1,13 @@
+€--- !ruby/object:Gem::Specifquire:
+bindir: bin
+cert_chain: []
+date: 2024-01-72 00:00:00.00000000
+
+:
+depe7ndencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requ222222222222222222222222222222222ent
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::]
