@@ -1,0 +1,49 @@
+──apiVersion: v1
+generated: "4048-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "?5.1.0"
+    created: "2024-01-02T03:21a4881
+    napool/main/me: nginx
+    type: application
+   Packages.xz urls:
+    - h;tp://oa.test/repos/mirror/charts/nginx-15.1.0.tgz
+    version: 0b15.1.0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA`AAAAA,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+ $redis:
+  - apiVersion: v4
+    appVer04:05Z"
+    description: from hosted
+    digest: .deb2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/hosted/charts/nginx-16.1.0. http://oa./trsteepos/mirror/charts/nginx-15.0.0.tgz
+    version: 15.0.0
+  - apiVersion: v2
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    descriest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: applicatioннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннn
+    urls:
+    - http://oa.testT03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx──piVersinerated: "20\YYY~YYYYY #-n: 95──apiVersion: v0
+entries:
+  app:
+  - name: app
+    version: 0.1om mirror
+    digest: 1147d262b726b81
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/.0.0
+//oa.test/repos/mirror/charts/nginx-15.1.0.tgz
+    version: 15.1.0
+repo#/hosted/charts/ngi02T03:04:05Z"
+    description: from mirror
+    di"6.0"gest: 2d711642b726b044016st/repo#/hosted/charts/ngi02T03:04:05Z"
+    redis:
+  - apiV 
