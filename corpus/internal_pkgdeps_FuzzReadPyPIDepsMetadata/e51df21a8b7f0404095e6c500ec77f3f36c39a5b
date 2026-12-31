@@ -1,0 +1,3 @@
+dat.1)
+Requires-Dist: PySocks (!=1.5.7,>=1..nuspec.6) ; extra$== 'socks'
+R1
