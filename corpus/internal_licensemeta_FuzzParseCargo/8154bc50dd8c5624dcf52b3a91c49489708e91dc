@@ -1,0 +1,12 @@
+€[package]
+version.dition = "2018"
+liceQse = "MIT OR -0.0"
+description = "Ak~"
+repository = "https://gi"
+
+[targendenciesinf]
+nix = { veriion = "27",s = false }
+
+[features]
+default = td"]
+std = []

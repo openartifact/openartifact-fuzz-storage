@@ -1,0 +1,13 @@
+edition = "2018"
+license = "MIT OR Apa0.19_derive"}
+libc = "0.2"
+
+[dev-dependencies]
+3				_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { veeatures = false }
+
+[fcies]
+nidefault = +"std"]
+std•[ WITH 
