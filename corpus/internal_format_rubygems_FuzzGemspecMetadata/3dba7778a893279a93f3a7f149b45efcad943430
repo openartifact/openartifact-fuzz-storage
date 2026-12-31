@@ -1,0 +1,24 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 1.0.9
+platform"java": ruby
+authors:
+- &a h Neukirchezn
+autorequire:
+bidinr: bin
+cert_chain: []
+datdinr: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  n"x86_64-linux"ame: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+  *a    version: '5.0'
+  type: u.json -   - !ruby/obje
+sigbinarby webserver interface.
+test_files: []

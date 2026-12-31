@@ -1,0 +1,59 @@
+€--- !ruby/object:Gem::Specification
+name: raco
+vserkin: !ruby/object:Gem::Version
+  version: 1.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bidinr: bin
+cert_chain: []
+date: 2024--0113 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gemcenses:
+- MIT
+metadata:
+  bug_tracker_< uri: https:/:Version
+  versionnr: bin
+cert_chain: []
+date: 2024--0113 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/o Leah Neukirchen
+autorequire:
+bidinr: bin
+cert_chain: []
+date: 2024--0113 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !'
+description: Rack provides a minimal interface between webservers and Ruby frameworks.
+email: rack@example.org
+omepage: httpsj://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+  bug_tracker_< uri: https:/:Version
+  version: 2.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bidonr: bin
+cert_chain: []
+date: 2024--0113 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - ck.rb
+homepage: httpssion: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      ce.
+test_files: []
