@@ -1,0 +1,8 @@
+€Metadata-Version: 2.me: requests
+V)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib6 (<3,>=1.21.1)
+Requires-Dist: PySock.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: c^lor colorama
+ama
+rsion :1
