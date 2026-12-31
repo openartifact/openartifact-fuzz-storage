@@ -1,0 +1,12 @@
+€--- !ruire:
+bindir: bin
+cert_chain: []
+date: 2024-01-3< 1 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name  version: 2.4.0
+requircert_chain: []
+date: 2024-01-3< 1 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::r inter#face.
+!est_files: []
