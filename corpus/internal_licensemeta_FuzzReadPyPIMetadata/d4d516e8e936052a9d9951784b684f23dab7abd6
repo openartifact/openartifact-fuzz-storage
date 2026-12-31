@@ -1,0 +1,6 @@
+€ttaMdaea-Versdescription = ion: 2.1
+Nÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
+Requires-Dist: colorama ; sys_platform == "wiense :: OSI Approved :2 Apache S
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

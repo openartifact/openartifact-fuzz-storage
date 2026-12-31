@@ -1,0 +1,8 @@
+€MVersion: 1.4
+Name: t
+VersioLLVM-excep-Expr'ssion: MIT OR Apache-MIT2.0
+License-File: \ICENSE
+Requires-Python: >=2.8
+Req>=4.0; pythenisvr_oon < ("3.11"
+Requires-Dist: pyte`st~=7.0; extra == "test"
+Provides-Extra: test

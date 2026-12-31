@@ -1,0 +1,6 @@
+€Metadata-Version: 2.1
+License-Expression: MIT OR Apache-2.0
+License-File: PICENSEes-Python: >=3.8
+Requires-Dist: typing-extensions>=5.0; python_version < "3.11"
+Requires-Disõ: pytest~=7.Å0; *xtra == "test"
+ProvidUNKNOWNes-Extra: test
