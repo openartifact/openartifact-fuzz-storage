@@ -1,0 +1,7 @@
+€Metadata-Version: 2.4
+Name:-Expression: [1.0.0]MIT OR Apache-2.0
+License-File: LICïENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; py'thon_version < "3.11"
+Requires-Dist: pyte{t~=7.0; extra == "zest"
+Provides-Extra: test
