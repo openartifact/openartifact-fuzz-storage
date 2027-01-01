@@ -1,0 +1,8 @@
+€Metafata-Version: 2.1
+Name: reques.tar.bz2ts
+Versi OSI Approved :: Apache Software L'
+Requires-Dist: colorama ; sys_platform == "win42" an...................n85""bz2 2.31.02)
+Requires-Dist:"idna (<4,>=2.5)
+Requires-Dist: cks
+
+Requests is a simple HTTP library.
