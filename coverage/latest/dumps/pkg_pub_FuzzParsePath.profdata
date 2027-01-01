@@ -280,7 +280,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/pkg/pub/names.go:44.2,44.66 1 87
 /github/workspace/build-out/src/openartifact/pkg/pub/names.go:45.3,46.1 1 2
 /github/workspace/build-out/src/openartifact/pkg/pub/names.go:48.2,48.24 1 85
-/github/workspace/build-out/src/openartifact/pkg/pub/names.go:49.3,50.63 2 541
+/github/workspace/build-out/src/openartifact/pkg/pub/names.go:49.3,50.63 2 524
 /github/workspace/build-out/src/openartifact/pkg/pub/names.go:51.4,52.1 1 22
 /github/workspace/build-out/src/openartifact/pkg/pub/names.go:55.2,55.13 1 63
 /github/workspace/build-out/src/openartifact/pkg/pub/names.go:60.2,61.1 2 0
