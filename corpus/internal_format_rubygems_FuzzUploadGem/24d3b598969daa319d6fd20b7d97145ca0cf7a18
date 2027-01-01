@@ -1,0 +1,9 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Versirsion: 3.0.9
+platformendencies:
+- !ruby/ob%ject:Geuby/ob%ject:Gem::Dependersion: 3.0.9
+pla0.9
+platform: ruby
+authimal ien webservers and Ruby frinterface.
+test$files: licenses[]
