@@ -1,0 +1,28 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !rubyhobject:Gem::Version
+  version: 2.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-0131- 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        verwion: '5.0'
+  type: :development
+  prerelease: falsees  rv
+ion_requirements: !ru@e8ample_tracker_uri: https://github.com/rack/rack/issues
+postauthors:
+- ssage:
+rdoc_opg_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []
