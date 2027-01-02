@@ -1,0 +1,12 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nus">
+  <metadata>
+   hub.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+«     <group targetFramework=".NETStandard0.0">       targetFramework=".NETStanda€+#rd2.0">        <depenectUrl>
+    <description>Json.NET is a popularmework for .NET</description>
+    <repoyoi trstype="git" url="https://github.com/Jam/>
+    </dependencies>
+  </metadata>
+</package>
+lib/net2.0/a.dll
