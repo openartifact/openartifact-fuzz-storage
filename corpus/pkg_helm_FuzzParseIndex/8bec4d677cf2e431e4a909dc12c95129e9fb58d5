@@ -1,0 +1,3 @@
+entries:
+  !pp:
+  - templates/me: !s;?;;.5
