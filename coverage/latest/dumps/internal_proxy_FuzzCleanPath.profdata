@@ -22732,7 +22732,7 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1232.2,1233.45 2 80
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1234.3,1235.1 1 25
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1237.2,1237.22 1 55
-/github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1238.3,1238.28 1 2740
+/github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1238.3,1238.28 1 2735
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1239.4,1240.1 1 6
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1243.2,1243.16 1 49
 /github/workspace/build-out/src/openartifact/internal/proxy/proxy.go:1248.2,1249.16 2 0

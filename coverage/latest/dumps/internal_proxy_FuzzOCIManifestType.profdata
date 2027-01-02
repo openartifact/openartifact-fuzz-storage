@@ -17150,10 +17150,10 @@ mode: atomic
 /github/workspace/build-out/src/openartifact/internal/netutil/stall.go:64.2,67.1 4 0
 /github/workspace/build-out/src/openartifact/internal/netutil/stall.go:68.2,69.1 4 0
 /github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:29.2,30.16 2 1606
-/github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:31.3,32.1 1 973
-/github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:34.2,34.64 1 633
+/github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:31.3,32.1 1 974
+/github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:34.2,34.64 1 632
 /github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:35.3,36.1 1 548
-/github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:38.2,38.18 1 85
+/github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:38.2,38.18 1 84
 /github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:43.2,43.38 1 0
 /github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:44.3,45.1 1 0
 /github/workspace/build-out/src/openartifact/internal/ocipath/mediatype.go:47.2,47.26 1 0
